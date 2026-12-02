@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:13:11+00:00",
+  "generated_at": "2026-12-02T09:16:41+00:00",
   "postal_code": "V5K0A1",
   "items": [
     {
@@ -12,35 +12,19 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 0.29,
-      "best_unit_price": 0.29,
-      "median_price": 0.29,
+      "best_price": null,
+      "best_unit_price": null,
+      "median_price": null,
       "thresholds": {
         "good": 0.29,
         "fair": 3.55,
         "min_seen": 0.29,
         "max_seen": 12.0,
-        "samples": 61
+        "samples": 60
       },
       "user_good_price": null,
-      "offers": [
-        {
-          "merchant": "Walmart",
-          "name": "Banana",
-          "price": 0.29,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": null,
-          "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC84MTM1MDk0YTNkMjk5NGJkZWFlOWU4NGNkNzEyY2M2OS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg0TVRNMU1EazBZVE5rTWprNU5HSmtaV0ZsT1dVNE5HTmtOekV5WTJNMk9TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY3MDM3MX19fV19&Signature=CL9Wu6FItYqbF7d1IoLJ4oCad-60QO16KKlSsadJo25BYImXNYfXs24wWjDunAXEnqAdEYozWy8NZavNr-vZmGDIKcY5KnGX3Hhbd7pA~mJLr6nYVvtVPAf8oRn6MJg9L4YhYCSiDf8019vLXe8oXOj6kLWLosBb5Xnjl64WKcf7Y3P7FJrDpYyf1M4QzXekk0vaVV6cmzAYDPeQ-RiVF6tzJW5o--zqPiYksHB0171sX6XVuD7b0uISSArn8oNvR4GfZSOeyBbwgfIPVLZyAhKGMDvrq3X8AQ8o6pBX3l0Yi0qc04yF-6NxiDCQlPO~AXWOl0nYl6Mzl~yd7wpzPQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
-        }
-      ],
+      "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 12.0
-        },
         {
           "date": "2026-09-03",
           "best_price": 12.0
@@ -296,7 +280,7 @@
       },
       "best_price": 1.99,
       "best_unit_price": 1.99,
-      "median_price": 2.98,
+      "median_price": 2.99,
       "thresholds": {
         "good": 0.99,
         "fair": 1.28,
@@ -308,14 +292,14 @@
       "offers": [
         {
           "merchant": "FreshCo",
-          "name": "Gala Apples Product of British Columbia, Canada Extra Fancy 4.39/kg",
+          "name": "Ambrosia Apples Product of British Columbia, Canada Extra Fancy or Navel Oranges Product of USA 4.39/kg",
           "price": 1.99,
           "pre_price_text": "only",
           "post_price_text": "/lb",
           "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441213611/1795137844/extra_large.jpg"
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190079/1795838211/extra_large.jpg"
         },
         {
           "merchant": "Loblaws",
@@ -385,14 +369,25 @@
         },
         {
           "merchant": "Buy-Low Foods",
-          "name": "Cosmic Crisp Apples",
-          "price": 4.97,
+          "name": "Western Family Apples",
+          "price": 4.47,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": "WOW!",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442198449/1795826044/extra_large.jpg"
+        },
+        {
+          "merchant": "Nesters Market",
+          "name": "Western Family Apples",
+          "price": 5.99,
           "pre_price_text": null,
           "post_price_text": "ea",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441397173/1795410219/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142694/1795827607/extra_large.jpg"
         },
         {
           "merchant": "No Frills",
@@ -406,17 +401,6 @@
           "image_url": "https://f.wishabi.net/page_items/441281565/1795223136/extra_large.jpg"
         },
         {
-          "merchant": "Nesters Market",
-          "name": "Organic Gala Apples",
-          "price": 6.99,
-          "pre_price_text": null,
-          "post_price_text": "ea",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441290981/1795206522/extra_large.jpg"
-        },
-        {
           "merchant": "Real Canadian Superstore",
           "name": "NO NAME\u00ae NATURALLY IMPERFECT\u2122 APPLES, 6 LB",
           "price": 7.0,
@@ -426,13 +410,20 @@
           "valid_from": "2026-11-26T08:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441295882/1795223444/extra_large.jpg"
+        },
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "FARMER'S MARKET\u2122 AMBROSIA OR GALA APPLES, 5 LB BAG",
+          "price": 8.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE 39%",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202657/1795844355/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 0.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 0.97
@@ -784,6 +775,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.99
         }
       ],
       "notes": []
@@ -798,9 +793,9 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 4.44,
-      "best_unit_price": 4.44,
-      "median_price": 6.99,
+      "best_price": 1.99,
+      "best_unit_price": 1.99,
+      "median_price": 5.97,
       "thresholds": {
         "good": 1.27,
         "fair": 1.48,
@@ -810,6 +805,28 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "FreshCo",
+          "name": "Ambrosia Apples Product of British Columbia, Canada Extra Fancy or Navel Oranges Product of USA 4.39/kg",
+          "price": 1.99,
+          "pre_price_text": "only",
+          "post_price_text": "/lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190079/1795838211/extra_large.jpg"
+        },
+        {
+          "merchant": "Nesters Market",
+          "name": "Navel Oranges",
+          "price": 2.49,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142696/1795827609/extra_large.jpg"
+        },
         {
           "merchant": "Walmart",
           "name": "Your Fresh Market\u2122 mandarins",
@@ -833,26 +850,15 @@
           "image_url": "https://f.wishabi.net/page_items/442060490/1795710075/extra_large.jpg"
         },
         {
-          "merchant": "Nesters Market",
-          "name": "Mandarin Oranges",
-          "price": 6.99,
+          "merchant": "Safeway",
+          "name": "Navel Oranges",
+          "price": 8.88,
           "pre_price_text": null,
-          "post_price_text": "ea",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441417754/1795449637/extra_large.jpg"
-        },
-        {
-          "merchant": "Thrifty Foods",
-          "name": "Organic Mandarin Oranges",
-          "price": 8.99,
-          "pre_price_text": null,
-          "post_price_text": "EACH",
-          "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441059476/1795193156/extra_large.jpg"
+          "post_price_text": null,
+          "sale_story": "100 Scene+ PTS when you buy 2",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976778/1795641419/extra_large.jpg"
         },
         {
           "merchant": "Choices Markets",
@@ -864,13 +870,20 @@
           "valid_from": "2026-11-26T05:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441194885/1795077639/extra_large.jpg"
+        },
+        {
+          "merchant": "Thrifty Foods",
+          "name": "Organic Mandarin Oranges",
+          "price": 8.99,
+          "pre_price_text": null,
+          "post_price_text": "EACH",
+          "sale_story": null,
+          "valid_from": "2026-11-26T07:00:00+00:00",
+          "valid_to": "2026-12-03T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441059476/1795193156/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.99
@@ -1222,6 +1235,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.44
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.99
         }
       ],
       "notes": []
@@ -1236,9 +1253,9 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 2.99,
-      "best_unit_price": 2.99,
-      "median_price": 5.0,
+      "best_price": 1.92,
+      "best_unit_price": 1.92,
+      "median_price": 2.99,
       "thresholds": {
         "good": 1.97,
         "fair": 1.99,
@@ -1248,6 +1265,17 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Real Canadian Superstore",
+          "name": "TOMATOES ON THE VINE",
+          "price": 1.92,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192751/1795830568/extra_large.jpg"
+        },
         {
           "merchant": "FreshCo",
           "name": "Tomatoes on the Vine Product of Canada 6.59/kg",
@@ -1260,22 +1288,18 @@
           "image_url": "https://f.wishabi.net/page_items/441213628/1795137866/extra_large.jpg"
         },
         {
-          "merchant": "Real Canadian Superstore",
-          "name": "PC\u00ae BISTRO COCKTAIL TOMATOES ON THE VINE, 454 G",
-          "price": 5.0,
+          "merchant": "Thrifty Foods",
+          "name": "Tomatoes on the Vine",
+          "price": 2.99,
           "pre_price_text": null,
-          "post_price_text": null,
+          "post_price_text": "/lb",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441295908/1795223455/extra_large.jpg"
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001807/1795768474/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.92
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.99
@@ -1627,6 +1651,10 @@
         {
           "date": "2026-12-01",
           "best_price": 2.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.92
         }
       ],
       "notes": []
@@ -1662,14 +1690,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85Njk2NTFjYWY3MDA3MGNhYWM1Zjk2NGE3YTkwOTIwMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TmprMk5URmpZV1kzTURBM01HTmhZV00xWmprMk5HRTNZVGt3T1RJd01TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4ODc0MX19fV19&Signature=lr3PS4KzBU~GxopU1jTDL~X-ft9c0blvklbH8I40WYOopqHpww58m7WBPHD-Ykogy6jARwFEj9WsVAKmo9qE3IRlEnwlP0ZNmu3OnRqF824mIN~tce64reR1TlaN1JmU5-5AdVS7EauT9fZ2pkNrgHdfi6NpE6EF4paFz-pULt5iFBD8nLvVq9371AI~K4~WEtIMoz7r6R9eto2zjdyHkfUQX~wHuQcUXlvBOXxLL8OWYoFFPmipE3ThUD9KlaYBmFzrYO5cDdC7c-1lZf70ueggr0vHcepWmR1TZAauYpsNCEj6ibhWC0vJSScaMW6Jqfm8dXwh6egAClgyeCUxXQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85Njk2NTFjYWY3MDA3MGNhYWM1Zjk2NGE3YTkwOTIwMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TmprMk5URmpZV1kzTURBM01HTmhZV00xWmprMk5HRTNZVGt3T1RJd01TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwNzc0OX19fV19&Signature=sHauuFyMNZyK-UvZxvMNRgHafK4dIIw4PGAHq7xri7iAWXDFay6EoL3KWyTaBSmAjpQDb1OjEDAsCuqBF578AlahCiiEcXlnZDxXUYllXb7WAg-B4Pr6xTs-tWE6EVblf03MUYqZlCdeX2R4Uskydq-tTrOK6dew0ID9uVlZnWg~UVu0egVrTI4bNewerM37jIOgpLCvObw-yGKRJrmVEY6p~dDl9-ipVhhiWB3kA06Xck6SxZRWUjnCvpA5-DMGcP1fIHCVPOtnXNChC7FDLV5aUMYkvb6QE58c4IeOshrGPvdVSRjyq5XhDxDMQrAtKt6~BV6cA14rDE5UOep9Ig__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.47
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.47
@@ -2020,6 +2044,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 2.47
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 2.47
         }
       ],
@@ -2090,13 +2118,42 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441059471/1795193152/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "FARMER'S MARKET\u2122 RUSSET POTATOES",
+          "price": 6.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE UP TO 49%",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156996/1795822086/extra_large.jpg"
+        },
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "FARMER'S MARKET\u2122 RUSSET POTATOES, 10 LB BAG",
+          "price": 6.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE UP TO 49%",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202654/1795844353/extra_large.jpg"
+        },
+        {
+          "merchant": "Real Canadian Superstore",
+          "name": "NO NAME\u00ae NATURALLY IMPERFECT\u2122 RED POTATO, RUSSET POTATO, 20 LB",
+          "price": 7.0,
+          "pre_price_text": "SALE",
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442420474/1796157139/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 0.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 5.99
@@ -2432,6 +2489,10 @@
         {
           "date": "2026-12-01",
           "best_price": 0.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 0.97
         }
       ],
       "notes": []
@@ -2448,10 +2509,10 @@
       },
       "best_price": 1.29,
       "best_unit_price": 1.29,
-      "median_price": 2.99,
+      "median_price": 2.74,
       "thresholds": {
         "good": 0.94,
-        "fair": 1.28,
+        "fair": 1.29,
         "min_seen": 0.94,
         "max_seen": 2.0,
         "samples": 89
@@ -2481,15 +2542,37 @@
           "image_url": "https://f.wishabi.net/page_items/441213685/1795137843/extra_large.jpg"
         },
         {
+          "merchant": "Your Independent Grocer",
+          "name": "FARMER'S MARKET\u2122 CARROTS 1.8KG OR YELLOW ONIONS 3 KG",
+          "price": 2.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE UP TO 50\u00a2",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202374/1795844352/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "FARMER'S MARKET\u2122 CARROTS, 2 LB BAG OR YELLOW ONIONS, 3 LB BAG",
+          "price": 2.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE UP TO 50\u00a2",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156330/1795822085/extra_large.jpg"
+        },
+        {
           "merchant": "Walmart",
-          "name": "Your Fresh Market\u2122 carrots",
-          "price": 2.94,
+          "name": "Your Fresh Market\u2122 carrots or yellow onions",
+          "price": 2.74,
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441503813/1795502929/extra_large.jpg"
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442014779/1796112075/extra_large.jpg"
         },
         {
           "merchant": "Safeway",
@@ -2503,26 +2586,15 @@
           "image_url": "https://f.wishabi.net/page_items/441067027/1795043056/extra_large.jpg"
         },
         {
-          "merchant": "Your Independent Grocer",
-          "name": "FARMER'S MARKET CARROTS, 2 LB BAG OR YELLOW ONIONS, 3 LB BAG",
-          "price": 3.0,
+          "merchant": "Thrifty Foods",
+          "name": "Organic Carrots",
+          "price": 3.99,
           "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": "PRODUCT OF CANADA",
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441321147/1795243619/extra_large.jpg"
-        },
-        {
-          "merchant": "Loblaws",
-          "name": "FARMER'S MARKET\u2122 CARROTS, 2 LB BAG OR YELLOW ONIONS, 3 LBS BAG",
-          "price": 3.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441294308/1795217291/extra_large.jpg"
+          "post_price_text": "EACH",
+          "sale_story": "50 Scene+ PTS when you buy 1",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001811/1795768477/extra_large.jpg"
         },
         {
           "merchant": "Choices Markets",
@@ -2537,10 +2609,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 0.94
-        },
         {
           "date": "2026-09-03",
           "best_price": 0.94
@@ -2892,6 +2960,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.29
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.29
         }
       ],
       "notes": []
@@ -2910,7 +2982,7 @@
       "best_unit_price": 2.99,
       "median_price": 3.49,
       "thresholds": {
-        "good": 1.97,
+        "good": 1.98,
         "fair": 1.99,
         "min_seen": 1.88,
         "max_seen": 2.99,
@@ -2931,25 +3003,25 @@
         },
         {
           "merchant": "Real Canadian Superstore",
-          "name": "BROCCOLI STALKS",
-          "price": 3.44,
+          "name": "BROCCOLI CROWNS",
+          "price": 2.99,
           "pre_price_text": null,
-          "post_price_text": null,
+          "post_price_text": "lb",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441296005/1795223452/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192764/1795830576/extra_large.jpg"
         },
         {
           "merchant": "Safeway",
           "name": "Broccoli Crowns",
           "price": 3.49,
           "pre_price_text": null,
-          "post_price_text": "/lb",
+          "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441066403/1795043057/extra_large.jpg"
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976782/1795641423/extra_large.jpg"
         },
         {
           "merchant": "Nesters Market",
@@ -2976,10 +3048,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-02",
-          "best_price": 1.97
-        },
-        {
           "date": "2026-09-03",
           "best_price": 1.97
         },
@@ -3330,6 +3398,10 @@
         {
           "date": "2026-12-01",
           "best_price": 2.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 2.99
         }
       ],
       "notes": []
@@ -3341,9 +3413,9 @@
       "type": "generic",
       "query": "romaine lettuce",
       "unit_size": null,
-      "best_price": 5.99,
+      "best_price": 3.97,
       "best_unit_price": null,
-      "median_price": 5.99,
+      "median_price": 4.99,
       "thresholds": {
         "good": 3.97,
         "fair": 4.97,
@@ -3353,6 +3425,39 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Buy-Low Foods",
+          "name": "Western Family Romaine Hearts",
+          "price": 3.97,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442198408/1795826043/extra_large.jpg"
+        },
+        {
+          "merchant": "Safeway",
+          "name": "Romaine Hearts",
+          "price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976580/1795641397/extra_large.jpg"
+        },
+        {
+          "merchant": "FreshCo",
+          "name": "Romaine Hearts 3 pk Product of USA or Mexico - FreshCo Scene+",
+          "price": 4.99,
+          "pre_price_text": "only",
+          "post_price_text": null,
+          "sale_story": "50 Scene+ PTS when you buy 1",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190075/1795838209/extra_large.jpg"
+        },
         {
           "merchant": "No Frills",
           "name": "ROMAINE HEARTS",
@@ -3367,10 +3472,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-02",
-          "best_price": 1.99
-        },
-        {
           "date": "2026-09-03",
           "best_price": 1.99
         },
@@ -3717,6 +3818,10 @@
         {
           "date": "2026-12-01",
           "best_price": 5.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.97
         }
       ],
       "notes": []
@@ -3731,9 +3836,9 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 5.99,
-      "best_unit_price": 5.99,
-      "median_price": 5.99,
+      "best_price": 2.99,
+      "best_unit_price": 2.99,
+      "median_price": 2.99,
       "thresholds": {
         "good": 1.99,
         "fair": 4.98,
@@ -3745,21 +3850,17 @@
       "offers": [
         {
           "merchant": "FreshCo",
-          "name": "Sweet Bell Peppers 4 pk Product of Canada or Mexico - FreshCo Scene+",
-          "price": 5.99,
+          "name": "Green Sweet Bell Pepper or Broccoli Crowns Product of USA or Mexico 6.59/kg",
+          "price": 2.99,
           "pre_price_text": "only",
-          "post_price_text": null,
-          "sale_story": "100 Scene+ PTS when you buy 1",
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441213607/1795137839/extra_large.jpg"
+          "post_price_text": "/lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190060/1795838199/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.99
@@ -4059,6 +4160,10 @@
         {
           "date": "2026-12-01",
           "best_price": 5.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 2.99
         }
       ],
       "notes": []
@@ -4094,17 +4199,6 @@
           "image_url": "https://f.wishabi.net/page_items/441397176/1795410221/extra_large.jpg"
         },
         {
-          "merchant": "Nesters Market",
-          "name": "Long English Cucumber",
-          "price": 1.99,
-          "pre_price_text": null,
-          "post_price_text": "ea",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441290987/1795206526/extra_large.jpg"
-        },
-        {
           "merchant": "Thrifty Foods",
           "name": "Long English Cucumbers",
           "price": 1.99,
@@ -4114,6 +4208,17 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441059583/1795193157/extra_large.jpg"
+        },
+        {
+          "merchant": "Nesters Market",
+          "name": "Long English Cucumber",
+          "price": 1.99,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": null,
+          "valid_from": "2026-11-26T08:00:00+00:00",
+          "valid_to": "2026-12-03T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441290987/1795206526/extra_large.jpg"
         },
         {
           "merchant": "Safeway",
@@ -4155,9 +4260,9 @@
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441321162/1795243633/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202669/1795844365/extra_large.jpg"
         },
         {
           "merchant": "Loblaws",
@@ -4166,16 +4271,12 @@
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441294323/1795217308/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442157011/1795822098/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 0.77
-        },
         {
           "date": "2026-09-03",
           "best_price": 0.77
@@ -4502,6 +4603,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 1.47
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 1.47
         }
       ],
@@ -4533,18 +4638,30 @@
       "type": "generic",
       "query": "blueberries pint",
       "unit_size": null,
-      "best_price": null,
+      "best_price": 8.5,
       "best_unit_price": null,
-      "median_price": null,
+      "median_price": 8.5,
       "thresholds": {
         "good": 4.0,
         "fair": 5.0,
         "min_seen": 3.5,
-        "max_seen": 6.99,
-        "samples": 51
+        "max_seen": 8.5,
+        "samples": 52
       },
       "user_good_price": null,
-      "offers": [],
+      "offers": [
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "BLUEBERRIES, PINT",
+          "price": 8.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202662/1795844359/extra_large.jpg"
+        }
+      ],
       "history": [
         {
           "date": "2026-09-10",
@@ -4749,6 +4866,10 @@
         {
           "date": "2026-11-25",
           "best_price": 5.0
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 8.5
         }
       ],
       "notes": []
@@ -4762,9 +4883,9 @@
       "unit_size": null,
       "best_price": 0.97,
       "best_unit_price": null,
-      "median_price": 4.99,
+      "median_price": 4.98,
       "thresholds": {
-        "good": 2.79,
+        "good": 2.0,
         "fair": 3.58,
         "min_seen": 0.97,
         "max_seen": 4.99,
@@ -4782,6 +4903,28 @@
           "valid_from": "2026-11-26T08:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/442060485/1795710074/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "AVOCADO",
+          "price": 1.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156998/1795822087/extra_large.jpg"
+        },
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "AVOCADO",
+          "price": 1.0,
+          "pre_price_text": null,
+          "post_price_text": "each",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202656/1795844354/extra_large.jpg"
         },
         {
           "merchant": "Thrifty Foods",
@@ -4806,15 +4949,37 @@
           "image_url": "https://f.wishabi.net/page_items/441213759/1795137853/extra_large.jpg"
         },
         {
+          "merchant": "Walmart",
+          "name": "Caribbean avocados",
+          "price": 4.98,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442175440/1796103866/extra_large.jpg"
+        },
+        {
           "merchant": "No Frills",
-          "name": "CAULIFLOWER or AVOCADOS, PKG OF 5 OR 6",
+          "name": "AVOCADOS, PKG OF 5 OR 6",
           "price": 4.99,
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441281562/1795223133/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442167768/1795821770/extra_large.jpg"
+        },
+        {
+          "merchant": "Nesters Market",
+          "name": "Western Family Avocados",
+          "price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142664/1795827608/extra_large.jpg"
         },
         {
           "merchant": "Wholesale Club and Club Entrep\u00f4t",
@@ -4826,17 +4991,6 @@
           "valid_from": "2026-11-12T05:00:00+00:00",
           "valid_to": "2026-12-03T07:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/439771290/1793859694/extra_large.jpg"
-        },
-        {
-          "merchant": "Nesters Market",
-          "name": "Organic Avocados",
-          "price": 6.0,
-          "pre_price_text": "2 for",
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441290983/1795206523/extra_large.jpg"
         },
         {
           "merchant": "Safeway",
@@ -4851,10 +5005,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.79
-        },
         {
           "date": "2026-09-03",
           "best_price": 4.99
@@ -5205,6 +5355,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 0.97
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 0.97
         }
       ],
@@ -5239,6 +5393,28 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441066856/1795043052/extra_large.jpg"
+        },
+        {
+          "merchant": "Thrifty Foods",
+          "name": "Fresh Garlic",
+          "price": 2.88,
+          "pre_price_text": "2/",
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001784/1795768476/extra_large.jpg"
+        },
+        {
+          "merchant": "No Frills",
+          "name": "ROOSTER\u2122 GARLIC, 1 KG",
+          "price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442167928/1795821762/extra_large.jpg"
         },
         {
           "merchant": "Loblaws",
@@ -5276,10 +5452,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-02",
-          "best_price": 2.88
-        },
-        {
           "date": "2026-09-03",
           "best_price": 5.0
         },
@@ -5614,6 +5786,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.99
         }
       ],
       "notes": []
@@ -5629,7 +5805,7 @@
       "best_unit_price": null,
       "median_price": 4.0,
       "thresholds": {
-        "good": 0.88,
+        "good": 0.86,
         "fair": 0.99,
         "min_seen": 0.67,
         "max_seen": 6.99,
@@ -5668,7 +5844,7 @@
           "sale_story": "100 Scene+ PTS when you buy any 4",
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441291791/1795193161/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/441059480/1795193159/extra_large.jpg"
         },
         {
           "merchant": "Safeway",
@@ -5680,6 +5856,17 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441067030/1795043059/extra_large.jpg"
+        },
+        {
+          "merchant": "FreshCo",
+          "name": "Compliments Lemons 2 lb Product of South Africa or USA 907 or Kiwi 454 g Product of New Zealand or Italy - FreshCo Scene+",
+          "price": 4.99,
+          "pre_price_text": "only",
+          "post_price_text": null,
+          "sale_story": "50 Scene+ PTS when you buy 1",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190066/1795838203/extra_large.jpg"
         },
         {
           "merchant": "Nesters Market",
@@ -5705,10 +5892,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 0.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 6.99
@@ -6060,6 +6243,10 @@
         {
           "date": "2026-12-01",
           "best_price": 0.67
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 0.67
         }
       ],
       "notes": []
@@ -6074,9 +6261,9 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": null,
-      "best_unit_price": null,
-      "median_price": null,
+      "best_price": 6.79,
+      "best_unit_price": 6.79,
+      "median_price": 15.0,
       "thresholds": {
         "good": 6.79,
         "fair": 6.79,
@@ -6085,12 +6272,31 @@
         "samples": 78
       },
       "user_good_price": null,
-      "offers": [],
-      "history": [
+      "offers": [
         {
-          "date": "2026-09-02",
-          "best_price": 6.88
+          "merchant": "Walmart",
+          "name": "Maple Leaf Prime raised without antibiotics 3-piece boneless skinless chicken breasts",
+          "price": 6.79,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": "Rollback",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442014778/1796112075/extra_large.jpg"
         },
+        {
+          "merchant": "Real Canadian Superstore",
+          "name": "BONELESS, SKINLESS CHICKEN BREAST FILLETS FRESH, UP TO, 925 G",
+          "price": 15.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192677/1795830579/extra_large.jpg"
+        }
+      ],
+      "history": [
         {
           "date": "2026-09-09",
           "best_price": 2.99
@@ -6398,6 +6604,10 @@
         {
           "date": "2026-11-25",
           "best_price": 6.79
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 6.79
         }
       ],
       "notes": []
@@ -6412,8 +6622,8 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 4.49,
-      "best_unit_price": 4.49,
+      "best_price": 3.99,
+      "best_unit_price": 3.99,
       "median_price": 6.99,
       "thresholds": {
         "good": 3.97,
@@ -6427,13 +6637,13 @@
         {
           "merchant": "Thrifty Foods",
           "name": "BC Fresh Chicken Thighs",
-          "price": 4.49,
+          "price": 3.99,
           "pre_price_text": null,
           "post_price_text": "/lb",
           "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441059487/1795193152/extra_large.jpg"
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001926/1795768482/extra_large.jpg"
         },
         {
           "merchant": "No Frills",
@@ -6458,6 +6668,17 @@
           "image_url": "https://f.wishabi.net/page_items/441417757/1795449639/extra_large.jpg"
         },
         {
+          "merchant": "Safeway",
+          "name": "COMPLIMENTS Fresh AIR-CHILLED Boneless Skinless Chicken Thighs",
+          "price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976569/1795641391/extra_large.jpg"
+        },
+        {
           "merchant": "Choices Markets",
           "name": "Organic Chicken Thighs",
           "price": 8.99,
@@ -6470,10 +6691,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 5.99
@@ -6825,6 +7042,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.49
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.99
         }
       ],
       "notes": []
@@ -6839,8 +7060,8 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 5.99,
-      "best_unit_price": 5.99,
+      "best_price": 4.49,
+      "best_unit_price": 4.49,
       "median_price": 15.0,
       "thresholds": {
         "good": 2.89,
@@ -6851,6 +7072,17 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Safeway",
+          "name": "COMPLIMENTS Fresh AIR-CHILLED Whole Chicken or Drumsticks Family Size",
+          "price": 4.49,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "sale_story": "250 Scene+ PTS when you spend $25 or more",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976965/1795641402/extra_large.jpg"
+        },
         {
           "merchant": "Thrifty Foods",
           "name": "Bradner Farms BC Organic Whole Chicken or Cornish Hen",
@@ -6863,17 +7095,6 @@
           "image_url": "https://f.wishabi.net/page_items/441059437/1795193154/extra_large.jpg"
         },
         {
-          "merchant": "Loblaws",
-          "name": "PC\u00ae WHOLE CHICKEN, UP TO 1.7 KG",
-          "price": 15.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441294314/1795217298/extra_large.jpg"
-        },
-        {
           "merchant": "Your Independent Grocer",
           "name": "PC\u00ae WHOLE CHICKEN AIR CHILLED, UP TO 1.7 KG",
           "price": 15.0,
@@ -6883,13 +7104,20 @@
           "valid_from": "2026-11-26T08:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441321153/1795243625/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "PC\u00ae WHOLE CHICKEN, UP TO 1.7 KG",
+          "price": 15.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-11-26T08:00:00+00:00",
+          "valid_to": "2026-12-03T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441294314/1795217298/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 4.49
-        },
         {
           "date": "2026-09-03",
           "best_price": 4.49
@@ -7217,6 +7445,10 @@
         {
           "date": "2026-12-01",
           "best_price": 5.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.49
         }
       ],
       "notes": []
@@ -7233,7 +7465,7 @@
       },
       "best_price": 4.99,
       "best_unit_price": 4.99,
-      "median_price": 9.5,
+      "median_price": 9.0,
       "thresholds": {
         "good": 5.99,
         "fair": 6.99,
@@ -7255,6 +7487,28 @@
           "image_url": "https://f.wishabi.net/page_items/441213758/1795137851/extra_large.jpg"
         },
         {
+          "merchant": "Thrifty Foods",
+          "name": "Fresh Lean Ground Beef",
+          "price": 5.44,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001797/1795768476/extra_large.jpg"
+        },
+        {
+          "merchant": "Safeway",
+          "name": "Fresh Lean Ground Beef Family Size\u2020",
+          "price": 5.44,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976578/1795641396/extra_large.jpg"
+        },
+        {
           "merchant": "Walmart",
           "name": "Our Promise lean ground beef",
           "price": 5.98,
@@ -7264,6 +7518,28 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441398912/1795492457/extra_large.jpg"
+        },
+        {
+          "merchant": "Nesters Market",
+          "name": "Extra Lean Ground Beef",
+          "price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142656/1795827603/extra_large.jpg"
+        },
+        {
+          "merchant": "Buy-Low Foods",
+          "name": "Lean Ground Beef",
+          "price": 9.0,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228070/1795826048/extra_large.jpg"
         },
         {
           "merchant": "No Frills",
@@ -7288,17 +7564,6 @@
           "image_url": "https://f.wishabi.net/page_items/441296018/1795223451/extra_large.jpg"
         },
         {
-          "merchant": "Loblaws",
-          "name": "PC\u00ae FREE FROM\u2122 LEAN GROUND BEEF, 454 G",
-          "price": 10.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441294311/1795217294/extra_large.jpg"
-        },
-        {
           "merchant": "Your Independent Grocer",
           "name": "PC\u00ae FREE FROM\u2122 LEAN GROUND BEEF, 454 G",
           "price": 10.0,
@@ -7310,22 +7575,18 @@
           "image_url": "https://f.wishabi.net/page_items/441321150/1795243622/extra_large.jpg"
         },
         {
-          "merchant": "Buy-Low Foods",
-          "name": "Lean Ground Beef (454g), Pasta (900g) Pasta Sauce (700 mL) Parmesan Cheese (250g) Garlic Baguette (325g)",
-          "price": 20.0,
-          "pre_price_text": "YOU PAY",
+          "merchant": "Loblaws",
+          "name": "PC\u00ae FREE FROM\u2122 LEAN GROUND BEEF, 454 G",
+          "price": 10.0,
+          "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
           "valid_from": "2026-11-26T08:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441397257/1795410220/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/441294311/1795217294/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 7.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 8.99
@@ -7677,6 +7938,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.99
         }
       ],
       "notes": []
@@ -7691,8 +7956,8 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 9.49,
-      "best_unit_price": 9.49,
+      "best_price": 7.99,
+      "best_unit_price": 7.99,
       "median_price": 9.49,
       "thresholds": {
         "good": 7.48,
@@ -7703,6 +7968,17 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Nesters Market",
+          "name": "Extra Lean Ground Beef",
+          "price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142656/1795827603/extra_large.jpg"
+        },
         {
           "merchant": "No Frills",
           "name": "EXTRA LEAN GROUND BEEF",
@@ -7716,10 +7992,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 8.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 8.99
@@ -8047,6 +8319,10 @@
         {
           "date": "2026-12-01",
           "best_price": 9.49
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 7.99
         }
       ],
       "notes": []
@@ -8087,10 +8363,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-02",
-          "best_price": 9.0
-        },
-        {
           "date": "2026-09-09",
           "best_price": 6.0
         },
@@ -8393,6 +8665,10 @@
         {
           "date": "2026-12-01",
           "best_price": 6.0
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 6.0
         }
       ],
       "notes": []
@@ -8407,9 +8683,9 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 6.99,
-      "best_unit_price": 6.99,
-      "median_price": 6.99,
+      "best_price": 3.0,
+      "best_unit_price": 3.0,
+      "median_price": 6.34,
       "thresholds": {
         "good": 3.0,
         "fair": 3.99,
@@ -8419,6 +8695,39 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Loblaws",
+          "name": "PORK LOIN COMBINATION CHOPS",
+          "price": 3.0,
+          "pre_price_text": null,
+          "post_price_text": "lb $6.61/kg",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156344/1795822096/extra_large.jpg"
+        },
+        {
+          "merchant": "Safeway",
+          "name": "Fresh Pork Loin Centre and Rib Combo Chops",
+          "price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976582/1795641398/extra_large.jpg"
+        },
+        {
+          "merchant": "Walmart",
+          "name": "Maple leaf Pork loin boneless centre and rib chops",
+          "price": 6.34,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442175572/1796103183/extra_large.jpg"
+        },
         {
           "merchant": "Nesters Market",
           "name": "Pork Chops",
@@ -8432,10 +8741,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 3.99
@@ -8787,6 +9092,10 @@
         {
           "date": "2026-12-01",
           "best_price": 6.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.0
         }
       ],
       "notes": []
@@ -8801,28 +9110,28 @@
         "value": 375,
         "unit": "g"
       },
-      "best_price": 9.77,
-      "best_unit_price": 0.0261,
-      "median_price": 9.77,
+      "best_price": 4.99,
+      "best_unit_price": 0.0133,
+      "median_price": 4.99,
       "thresholds": {
         "good": 4.97,
         "fair": 5.99,
         "min_seen": 4.0,
         "max_seen": 9.96,
-        "samples": 59
+        "samples": 60
       },
       "user_good_price": null,
       "offers": [
         {
-          "merchant": "Walmart",
-          "name": "Schneiders Bacon Cheddar Smoked Sausages, 375 G 375 G",
-          "price": 9.77,
+          "merchant": "Real Canadian Superstore",
+          "name": "PC\u00ae BACON, 375G",
+          "price": 4.99,
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": null,
-          "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC83MzlkOTg2MDc3NjlhNDcyYzVjMGRkZDJhOWVhNWQzMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgzTXpsa09UZzJNRGMzTmpsaE5EY3lZelZqTUdSa1pESmhPV1ZoTldRek15OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4NzUzNX19fV19&Signature=Q2JF4m2YpUqIT-OycIZuP1muMKPtzEDf0LIWY9cvW0fNbxPVUJFOqXe4ZxeHpQeHbasA07WhyQjQ1agga4OnmU8iS7Rj2hvD~3coQKDASUXQwi1wFnYYxm2Yoi6kMGMSdhCvTShdjOYAGFkQEL-l9ith7-j~gKnUwrHS9pWU8dpp35HmfL43F3v07siv9ddr6xhkM85-IEQk8fl~4qW7WB1h5qOTyY-1eCFfd26BTgpWx~5Aia9FrwyYF4n5lEjX4EmfD49z-eK00GEvde9bCHk4wIozjM5bXHsJeFUMYTx3FJMHfvJ7zyewmcS8SHzaNT10vZoaJbDncdmYQB8~3g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192678/1795830580/extra_large.jpg"
         }
       ],
       "history": [
@@ -9061,6 +9370,10 @@
         {
           "date": "2026-12-01",
           "best_price": 9.77
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.99
         }
       ],
       "notes": []
@@ -9075,8 +9388,8 @@
         "value": 1,
         "unit": "lb"
       },
-      "best_price": 4.29,
-      "best_unit_price": 4.29,
+      "best_price": 2.88,
+      "best_unit_price": 2.88,
       "median_price": 12.97,
       "thresholds": {
         "good": 2.99,
@@ -9089,14 +9402,25 @@
       "offers": [
         {
           "merchant": "Safeway",
-          "name": "Fresh Atlantic Salmon Filet",
-          "price": 4.29,
+          "name": "Coho Salmon Fillets",
+          "price": 2.88,
           "pre_price_text": null,
           "post_price_text": "/100 g",
-          "sale_story": "150 Scene+ PTS when you spend $16 or more",
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441066490/1795043055/extra_large.jpg"
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441976623/1795641398/extra_large.jpg"
+        },
+        {
+          "merchant": "Thrifty Foods",
+          "name": "Fresh Atlantic Salmon Fillets",
+          "price": 4.49,
+          "pre_price_text": null,
+          "post_price_text": "/100 g",
+          "sale_story": "150 Scene+ PTS when you spend $18 or more",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001827/1795768478/extra_large.jpg"
         },
         {
           "merchant": "Choices Markets",
@@ -9132,6 +9456,17 @@
           "image_url": "https://f.wishabi.net/page_items/441998804/1795650791/extra_large.jpg"
         },
         {
+          "merchant": "Buy-Low Foods",
+          "name": "Aqua Star Wild Sockeye Salmon Fillet",
+          "price": 12.97,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228064/1795826042/extra_large.jpg"
+        },
+        {
           "merchant": "Real Canadian Superstore",
           "name": "FRESH COHO SALMON FILLETS",
           "price": 13.0,
@@ -9141,6 +9476,28 @@
           "valid_from": "2026-11-26T08:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441296016/1795223450/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "FRESH ATLANTIC SALMON SKIN ON FILLETS",
+          "price": 16.0,
+          "pre_price_text": null,
+          "post_price_text": "lb $35.27/kg",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442157007/1795822094/extra_large.jpg"
+        },
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "FRESH ATLANTIC SALMON SKIN ON FILLETS",
+          "price": 16.0,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202665/1795844362/extra_large.jpg"
         },
         {
           "merchant": "FreshCo",
@@ -9155,10 +9512,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.99
@@ -9510,6 +9863,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.29
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 2.88
         }
       ],
       "notes": []
@@ -9545,14 +9902,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85NDgwNTA3ZTRiMzE3OWFiYmNhZjNjZDk1YTA5NDlkNy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TkRnd05UQTNaVFJpTXpFM09XRmlZbU5oWmpOalpEazFZVEE1TkRsa055OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4NTQ5NH19fV19&Signature=QbhfF~mFM9c1H0HjiqCMJl6RZnMjyM2dy3isgZXY8VTckzu9r6RCqeMUA1dx5Dv4Il3H7FUcbIAnHhFlfHxMNvwv1AA~etndD4CMGlbgHqgZ6HNAeoxOXpyKY6xctBzPopwhovxmt0gUtyBebGrvpoXlzVwrD-014Kw-t73JOHotzjj8IxILGl69~ZQnegvsahSGUh0agkgsDsyk-Rb9kSmIIMkl8xHSf0ZI9iPlwrS882faRp2-dr~vpH-VrMjJAxgWoPachb-upI64Mi5Mdf1Xeb6Int7F1S18rOL0VlRM1yxa6sQNFosoukzBd-Tr4sPlblguAEin3KMAHjz7GA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85NDgwNTA3ZTRiMzE3OWFiYmNhZjNjZDk1YTA5NDlkNy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TkRnd05UQTNaVFJpTXpFM09XRmlZbU5oWmpOalpEazFZVEE1TkRsa055OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwMzIwM319fV19&Signature=dT7yiIlHgxeu1-CBJKueNOCIfAzkLa20ZAOYHNtELUCEwJsYp5lPS5UcbMYr6pJ76gwHCmY1jiKHVtC-IhN5~fIWTlJFyr~TrBL4Yhhd~HWKiEg2OqhB1Aw0XOoXE7XgNR-a8ITuE3KD-wdPTNPQB7feeLbk393hDVvw4ZHuXxYEuKKtCIY75WOUHiT6ZGSWD6TUnj8Zr47DHEVl-EtsUHWuCZPWMeqqmFHTsoXka9dmopyi~VwdhD5w9CrOuELAMbNOpsCeUBnGmNH5Rfg6iVgjZNhB-th8dj895Tg-Ry2oGpKHqCZMqjbhSaZok1jZVcykuc-1i6LnlzTjzETC0g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 7.08
-        },
         {
           "date": "2026-09-03",
           "best_price": 7.08
@@ -9904,6 +10257,10 @@
         {
           "date": "2026-12-01",
           "best_price": 6.44
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 6.44
         }
       ],
       "notes": []
@@ -9939,14 +10296,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9lNDJjYWEyNDZlMjgxZjNmNzZhMDQ4MjZhNTg5MzljMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlsTkRKallXRXlORFpsTWpneFpqTm1OelpoTURRNE1qWmhOVGc1TXpsak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY3MjExMH19fV19&Signature=XTmZvr5jA1II7lsOtMQliyW2nyBEukRrucf4sB-o1BpE5vMy3bUAZEd2-r47xxFOjEDUUen4kvDl8gSykgTIgE62bRsYTrAWuqnf-M-gs76XYg57LD6O2ayphhPrlrd0BG3v-LN8CFY89rNoOFOe2-au~rvs3F7-~W4heYUpk19OHUaqcFIy4Eeyify6L3Q0OWW56jB5VBr8yskbAZh4P1vlEjxhmmXDcSWSNogr7MOVjNiIVyjA~YAN-2aRWspirNzpz-N71sFRGfnMEwxfC9odb4rJLDwswCJ7tlf5knvM-9oGb~j~w17o9JyaG~wo3IHWFMISUxDSFFIqyDObMA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9lNDJjYWEyNDZlMjgxZjNmNzZhMDQ4MjZhNTg5MzljMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlsTkRKallXRXlORFpsTWpneFpqTm1OelpoTURRNE1qWmhOVGc1TXpsak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwMTU3M319fV19&Signature=U5UZng42qteARF20a4LTRz75O5-ic4Sh4MQ3gklvlyPR5RjAjksTxV92PDpnk8KvXeeRZTe0iAlU5DgEXHP4EZAzACOiqgeBnybhiVlD-xhoTrgzL1eB2lxIwLKtDamusDpGWiMjrWIT2g-jjoPdSOvxtSBmDyYKIrJpztK~gGDnz9ei5FQx697avs6RlGBd6d3ouQ4aWqb5WkV2eLJ-4ZivK4scNXhIwknzyPHF-MZ2hUcAJPBvFmI7uSw17TSYuUzsYtfmyX4mLWzOjNFVaJfpWJHrd9DHmGk6GsMfoK89MCtxoRNPwSO8piOxYcjDZ83qbF1ECy~T1-dETxN9Bw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 6.44
-        },
         {
           "date": "2026-09-03",
           "best_price": 6.44
@@ -10297,6 +10650,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 6.44
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 6.44
         }
       ],
@@ -10333,14 +10690,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC84ZWI1NzVlZTlhZDhlYTMyNzM4Y2QxZDI0Zjg1OTBkMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg0WldJMU56VmxaVGxoWkRobFlUTXlOek00WTJReFpESTBaamcxT1RCa015OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4ODI2MX19fV19&Signature=mNmBDoOMPOPDp6TreKYSvGwSoBypjKi3KRy6p5tE4DLNafjTeSkCJupkhN1hfrNcMZvtlcJHzNgUjyWgJwTjBC3SgzhEZGZ969POtsJe509pw3yRhHC6AhIT3F725QKmrSiW6pVkVBxqoNXXfsoUvDfgsGaqSc0N7b-DbWUOpVsjK5kjqhOyYPHVJXBQ86f7YHVdNK1r1xM7qrOU0gNwGkETeEyorGOe9bba~wkJKy4rMqEdLC3ojaYgXxSUU2ODK1ktcprdfp0D~LtmmYoS-nfXk2H1UsWSK8XuLlfgGIzMFiPbA3Uk0FEwpw2JNnJv8~4oMV-3Ofkd4xF5c11ndQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC84ZWI1NzVlZTlhZDhlYTMyNzM4Y2QxZDI0Zjg1OTBkMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg0WldJMU56VmxaVGxoWkRobFlUTXlOek00WTJReFpESTBaamcxT1RCa015OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwNzc2Nn19fV19&Signature=pGrJBugRC5zC2e6hhj-ECgKWOqY53yOrC0coY9QMFz73jvfAFBfWLpkBDJzILoNmz-TJQ4UakemNDwXi2-jPbeZQ7n3IuhUq9T57UxF0vcmSW4B4DSftCqnS4txQWc2WDA4FGSZgKnokiEekswAGsxGz8GY4-a4A~ee0o08ffmdfFGbwBgnfQrhW6XVcpeou-4bCFLISPHRYmtE5JuClWVSQkKLT6Usv9fUK1OHIuPm0k5KpIfzgd7RYiBVaUK4OZMGsxVHpIXbDnA9~mCkutnHymC4ZjAKoFBS36vCruiRZCAEsxb8gkzxIAp5j1yYvK5AYBZH4qptY~8H0T01Puw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 4.16
-        },
         {
           "date": "2026-09-03",
           "best_price": 4.16
@@ -10691,6 +11044,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 4.16
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 4.16
         }
       ],
@@ -10754,10 +11111,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-02",
-          "best_price": 7.0
-        },
-        {
           "date": "2026-09-03",
           "best_price": 3.99
         },
@@ -11075,6 +11428,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 6.99
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 6.99
         }
       ],
@@ -11149,14 +11506,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9kOWJkYjg1ODhmMTYyZTcyNzIwYzQyMTk4NjE4ZDBjMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlrT1dKa1lqZzFPRGhtTVRZeVpUY3lOekl3WXpReU1UazROakU0WkRCak15OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY1NzQyMH19fV19&Signature=l1IQZTMMAnGsOgbYgYcpHhbX2E7CNsF5z0OEbPAAjbIvEa2jd5bmHG0B8LWXXrkTl8EG~-IlOYST8~ErD0iSPj7-sBzPkBJjbCHkeaCaa6-G2x3j7XelJQCyyAs4ZCcYwK4U3WdUkRWV~yCRGLPpszIyMFHWJvhP5zWCtGeK7honow~k7~GrJ2SkYTlxhpw3pJqFw1w3hIByMwitKvr-yqQ5Q93PyW71jigpf~GQmH5TIxSg0C7wtkF5N-BXWAl2Bs6KcNX7tVpP1DnHf6odc~5kA2w8dDYp7-QngD95oA5FBeOvkqMHis2HeIAmSQSTmC7MEIUlFRpzIfFWMpWXmg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9kOWJkYjg1ODhmMTYyZTcyNzIwYzQyMTk4NjE4ZDBjMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlrT1dKa1lqZzFPRGhtTVRZeVpUY3lOekl3WXpReU1UazROakU0WkRCak15OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njc5NDc4MH19fV19&Signature=gMBU9pYoxxKZGhuszUxcj5unF67malStbhKkQvpA6BJIsTEB9SwqN3Xh0N-GGC-Qyt8TkpNIOihc0wcTEAONqpmPHJAhuemtbRyy4Tu0ePoK9C1HmgLAlgkiEmJaQzrR6U0yZkFRNIhz5P6huk0WT0XCNTa5KOFHcae~m~dtsvQnSCqagnKC3UCWvxzx1kb7YcASQBpSoOR4ypCPEXB-RwOENLatW7dkJyUi-mi8lRbmHwivdTI0SY5kri2xn9r35J3tP2m5FKzLVREtvSutQ8ViuGaHU-4otf7DAefqgm5M2p5M-cVyDcyA0nhcJIRs~nHQyAFP3~z1CGaBxuKptw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 6.68
-        },
         {
           "date": "2026-09-03",
           "best_price": 6.68
@@ -11448,6 +11801,10 @@
         {
           "date": "2026-12-01",
           "best_price": 6.68
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 6.68
         }
       ],
       "notes": []
@@ -11481,18 +11838,40 @@
         "value": 320,
         "unit": "g"
       },
-      "best_price": 4.99,
-      "best_unit_price": 0.0156,
-      "median_price": 6.0,
+      "best_price": 1.5,
+      "best_unit_price": 0.0047,
+      "median_price": 5.99,
       "thresholds": {
         "good": 4.77,
         "fair": 4.98,
-        "min_seen": 4.0,
+        "min_seen": 1.5,
         "max_seen": 5.49,
         "samples": 89
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Real Canadian Superstore",
+          "name": "DAIYA DAIRY FREE CHEESE ALTERNATIVE SLICES, SHREDS, BLOCKS, SPREAD OR CRUMBLES, 170-227 G",
+          "price": 1.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "Get PC Optimum 1,500 pts, $150 back in points",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192778/1795830578/extra_large.jpg"
+        },
+        {
+          "merchant": "FreshCo",
+          "name": "Compliments Cheese Bars 400 g or Shredded Cheese 226-320 g",
+          "price": 4.88,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE UP TO 18%",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442189970/1795838199/extra_large.jpg"
+        },
         {
           "merchant": "No Frills",
           "name": "ARMSTRONG or PC\u00ae SHREDDED CHEESE 320-330 G, ARMSTRONG CHEESE 400 g",
@@ -11538,15 +11917,15 @@
           "image_url": "https://f.wishabi.net/page_items/441293992/1795217286/extra_large.jpg"
         },
         {
-          "merchant": "Real Canadian Superstore",
-          "name": "SAPUTO FETA, BOCCONCINI, MOZZARELLA FRESCA OR SHREDDED CHEESE, 140-200 G",
-          "price": 6.0,
+          "merchant": "Thrifty Foods",
+          "name": "Compliments Shredded Cheese",
+          "price": 5.99,
           "pre_price_text": null,
-          "post_price_text": "OVER LIMIT PAY 6.99 EA",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441295930/1795223445/extra_large.jpg"
+          "post_price_text": "EACH",
+          "sale_story": "100 Scene+ PTS when you buy",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442115265/1795768489/extra_large.jpg"
         },
         {
           "merchant": "Choices Markets",
@@ -11571,6 +11950,28 @@
           "image_url": "https://f.wishabi.net/page_items/441291087/1795206527/extra_large.jpg"
         },
         {
+          "merchant": "Walmart",
+          "name": "Armstrong cheese block 600 g or shreds 500 g",
+          "price": 7.98,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "Rollback",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442309118/1796103482/extra_large.jpg"
+        },
+        {
+          "merchant": "Safeway",
+          "name": "Shredded Cheese",
+          "price": 15.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441977206/1795641405/extra_large.jpg"
+        },
+        {
           "merchant": "Wholesale Club and Club Entrep\u00f4t",
           "name": "SHREDDED PIZZA MOZZARELLA CHEESE, 2.27 KG",
           "price": 37.0,
@@ -11583,10 +11984,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 5.49
-        },
         {
           "date": "2026-09-03",
           "best_price": 5.49
@@ -11938,6 +12335,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.5
         }
       ],
       "notes": []
@@ -11952,9 +12353,9 @@
         "value": 750,
         "unit": "g"
       },
-      "best_price": null,
-      "best_unit_price": null,
-      "median_price": null,
+      "best_price": 5.99,
+      "best_unit_price": 0.008,
+      "median_price": 5.99,
       "thresholds": {
         "good": 5.99,
         "fair": 5.99,
@@ -11963,12 +12364,20 @@
         "samples": 40
       },
       "user_good_price": null,
-      "offers": [],
-      "history": [
+      "offers": [
         {
-          "date": "2026-09-02",
-          "best_price": 2.87
-        },
+          "merchant": "FreshCo",
+          "name": "Yoplait Skyr Yogurt 750 g",
+          "price": 5.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE $2.50",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190023/1795838197/extra_large.jpg"
+        }
+      ],
+      "history": [
         {
           "date": "2026-09-09",
           "best_price": 5.99
@@ -12124,6 +12533,10 @@
         {
           "date": "2026-11-18",
           "best_price": 2.0
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 5.99
         }
       ],
       "notes": []
@@ -12159,14 +12572,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9iYWJlZDJkMTA0NzU1Y2VjY2NiNTEwMDM3MjQ1MDViNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlpWVdKbFpESmtNVEEwTnpVMVkyVmpZMk5pTlRFd01ETTNNalExTURWaU5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY3MDAwNH19fV19&Signature=njO82CtczZdl4hFdTBS57WN4ibXR-zOW9PKo05LcsvI3NGEikm4zr-a~K7AsglPQr2uq~NFB~TXkFGueWBu5vr3kh1fI4Wr3zrM-h-WzckKZaaMtQ~4hKKQCdGuk3GVWDD2fvwuYEkQksRMOELwqHTK7LU8wMgiiLWqwmuT0POBFpMqlNvnMrRXomT7J7x2v3coIVEEAil-r6gCyKJYy2zyi9gtwxyC79IjlrcW38xC-6lN6hkW9dcLF78nk0FpfzpcF51GKwRzSIsMrY4lzbA~PMdiXEm33y4HL7W8Onqk5B3nRkcmZHiSWKr7kIWdzPmyxpPQifxZltL77-7ITfA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9iYWJlZDJkMTA0NzU1Y2VjY2NiNTEwMDM3MjQ1MDViNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlpWVdKbFpESmtNVEEwTnpVMVkyVmpZMk5pTlRFd01ETTNNalExTURWaU5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwNTY1NH19fV19&Signature=OlmlnbWJV-JC06jBBmYO~ZXJrV-c6s798vHQ4-2sOJLod6MUrz-MxGzXrBiEQiliSKD2z4CXjzL0R1vNblt0bPbSPBiLVJimPiyJglWGUa7ijhD7DcKKgKPhh-hW-rfxWYgJZF~pfScqiJukgp9NxQLHLNpE6kXiU-xNiWojXSd5rFdHwDbtymkAt6UOIRYXHIXpA43PIxjaZz4F-ioBN4aLpvDhpfTuv6mM652pEm5xdyJDMS3hMpGpvxxsgbvTZFxrLrJ~Q3crjapAxxWSYTqhSIZvj6cJcKaTIgiGdUMzYDvYZ3P4YmJU01FmfN9dw2kpSWXVoeZC6nre8Otn2A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 5.56
-        },
         {
           "date": "2026-09-03",
           "best_price": 5.56
@@ -12349,6 +12758,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 5.56
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 5.56
         }
       ],
@@ -12385,14 +12798,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jYmRkNWZjMzYwOTRjYTMyNzA1YzhmOTkwYjVjYTBjMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqWW1Sa05XWmpNell3T1RSallUTXlOekExWXpobU9Ua3dZalZqWVRCak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY3MjQzN319fV19&Signature=n3H2hLc2jsNILksWT9VFkR5fxI57v7sPXGES52Ky2rQyfN4ND2yO5IDM4H-12s9xzC7~amBKWXfdx~0GiMn9g3BEKZQ5pCl6npaQ1PYLr3ZpOLJ37mU0GvTIpXqbI7nQXsHh0Po7DydAP4P7WEMBPajnXMN8CZo2eFgelSiLoK2ou3lxzQGbN6hyEdFbOYTcXZBlWpDGzl98ryzIDtKSxf1iZ~K24i2iUF~EFyVSSF8q7UHcKTjH7esbiQOIwCqE0W-H7hgPiH6w29ffyYHh287EbYB37bOfr-BG1M1YE0sC6n-RLZpvWgE-PV9Brj4lwaAIgZ7wNfM5GCz9BP8Qhw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jYmRkNWZjMzYwOTRjYTMyNzA1YzhmOTkwYjVjYTBjMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqWW1Sa05XWmpNell3T1RSallUTXlOekExWXpobU9Ua3dZalZqWVRCak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njc5NDQxOH19fV19&Signature=L7LeuUkkxjLBGRdwDpnkGn4ex5Mh2HDWaNqdH8bFq-ygjbnNyjKL0OQGooOGSkiaw0TztEGrpJOB9u5Pwn6WXRwIpXik6zBUFJyomTdXhGhTO6jntEmYDwK4s69VMM727OBbFtZsX7YU3GxmDDqkz0fqZ-q3Tgz2JS5GqduzK3hVz9oyp-YySouUR2oC7WmrtlLpj3REkOunaKXM-NCjYTIu52fOQU7HCTLE1axoZbkQl5~neXYIzPtXUDjviJszV1Y484NPGcpNrmAFXjO~Pm5puwGfdcLvMrOWVQ-aeMcTuvprlKI4jtpN3V3cPLWYzkHrz1tqclLn6mtfWLFtmg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.68
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.68
@@ -12744,6 +13153,10 @@
         {
           "date": "2026-12-01",
           "best_price": 2.68
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 2.68
         }
       ],
       "notes": []
@@ -12766,7 +13179,7 @@
         "fair": 3.99,
         "min_seen": 3.99,
         "max_seen": 10.0,
-        "samples": 36
+        "samples": 37
       },
       "user_good_price": null,
       "offers": [
@@ -12926,6 +13339,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.0
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.0
         }
       ],
       "notes": []
@@ -12975,17 +13392,6 @@
           "image_url": "https://f.wishabi.net/page_items/441213625/1795137862/extra_large.jpg"
         },
         {
-          "merchant": "Nesters Market",
-          "name": "Dempster's 100% Whole Grains Bread",
-          "price": 3.49,
-          "pre_price_text": null,
-          "post_price_text": "ea",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441417758/1795449639/extra_large.jpg"
-        },
-        {
           "merchant": "Thrifty Foods",
           "name": "Compliments Bagels 6 Pack or Dempster's White, Whole Wheat or Texas Toast Bread",
           "price": 3.49,
@@ -12995,13 +13401,20 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441287682/1795193170/extra_large.jpg"
+        },
+        {
+          "merchant": "Nesters Market",
+          "name": "Dempster's 100% Whole Grains Bread",
+          "price": 3.49,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "sale_story": null,
+          "valid_from": "2026-11-26T08:00:00+00:00",
+          "valid_to": "2026-12-03T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441417758/1795449639/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.47
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.49
@@ -13352,6 +13765,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 2.49
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 2.49
         }
       ],
@@ -13415,10 +13832,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-02",
-          "best_price": 1.99
-        },
-        {
           "date": "2026-09-03",
           "best_price": 1.99
         },
@@ -13769,6 +14182,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.99
         }
       ],
       "notes": []
@@ -13805,10 +14222,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 4.49
-        },
         {
           "date": "2026-09-09",
           "best_price": 3.48
@@ -13900,6 +14313,10 @@
         {
           "date": "2026-12-01",
           "best_price": 3.49
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.49
         }
       ],
       "notes": []
@@ -13932,14 +14349,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mZDc5ZDI2ZTI0ZjZkNDA4MjdiM2Y2MDJkMzRlYzM2OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltWkRjNVpESTJaVEkwWmpaa05EQTRNamRpTTJZMk1ESmtNelJsWXpNMk9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4ODQ2Mn19fV19&Signature=TBmSq1L0HIwQCAAydnTsYaFMOfW2MEIgskZIW1WKc91BU1SKwctvTTVoWYqLTPvlsd1w8-ljX1jy0CtUt8RrfpqCXA1aVXtkZk-v~vEmjKZTtOjc6CsyBBEWI8uncua-D6ZqLOUJ2uxk7gDqCU55SyzO1MCHQW8y259swvScxpxz1NfbpNn5RLmbukVDuoYaruQR4HNR0qU4FQFupGXjVT31VLmTdGT63qfnVZ4vKHd5S617K2QB5rwaJ6kmaq7BBH3ugiy5WnawiL2p5SgSQNqxk4MNIxLcHUUsmHC4ErUrXg7tFJXlWaJfqW9yCI1WnxWIOndfDnWlkXYyPQ85Dw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mZDc5ZDI2ZTI0ZjZkNDA4MjdiM2Y2MDJkMzRlYzM2OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltWkRjNVpESTJaVEkwWmpaa05EQTRNamRpTTJZMk1ESmtNelJsWXpNMk9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwMTA5NH19fV19&Signature=iQm7dovP0Fr7jC3LJWk0dtK5WX0sJgpf263CFBYRjMTui29dIXAH17W6De~2Bg225RXcn9MVuyKGFIaRdPnBKIb~kpTxDd4x4Kn0bfh3j7HWSqTQvJ0D56s-NwmXCPvNh4e9LAmlURp~1qsDa9BevU9zN6vJDTURj8D8f4akpJ7SRc0cRmafPLjYpGLX~01PIfWb56fRucMcBjuP7ijlOBvXx2bUElsc6NwEjPNTA~otom0pR3-w3ZBbBcwl8k-ao9mUyCnKstSTg1THFOYMSHixJeNrvdkcEdk2yBr~CR2wzTdTjFG2H7Uh90bBA3SveOJv7q33VogFGxvba8E1vg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.99
@@ -14259,6 +14672,10 @@
         {
           "date": "2026-12-01",
           "best_price": 2.68
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 2.68
         }
       ],
       "notes": []
@@ -14278,15 +14695,11 @@
         "fair": 2.99,
         "min_seen": 2.25,
         "max_seen": 7.5,
-        "samples": 62
+        "samples": 61
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.47
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.99
@@ -14565,14 +14978,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mMmQ4YmZiOTA5NDJiMDkyZjM0Njg0NDViYWY4NzdlMi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltTW1RNFltWmlPVEE1TkRKaU1Ea3laak0wTmpnME5EVmlZV1k0TnpkbE1pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4Nzk4NH19fV19&Signature=SJcQuPmGJwTBIoVjC6tl361RhIAASsbiwAwJFH8pJKf8Yvx7JYA3Hj4PJaPSo7o8RKP~PVpSXBnD-EVi3cg~eb~y23LAnPXAipwxZx-JRQKJPsPBnt2XgjFyv-4bhQ-mzR3BTNBeLzN3OmTyX~59zYlDGhItjpiYbmnU6HRgGrj2MOPb2HGd73Bs4--haiGSJKMki9yGba7Tkxh4mMnRv3AOXmpnYfKmbGATOrU2~9qVzVIDMCEHGQZSqxAZBlhONvMQZMf8m1bM1IRCPMJIyt2ZxHw4ETe9QMqDExMD9N0gtW4DQiyerSZotQJWwztOeeELeZhZLqTsPwg01OpAeQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mMmQ4YmZiOTA5NDJiMDkyZjM0Njg0NDViYWY4NzdlMi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltTW1RNFltWmlPVEE1TkRKaU1Ea3laak0wTmpnME5EVmlZV1k0TnpkbE1pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwMzQ3M319fV19&Signature=gXpuJWuFo5Cv74cOJQhR-Fiu5IEEXFng89MOdpmjUlSu8EqpWw-d6OmN86cZa4yU0TqqCLEn19Z2c-lrd-uJ01pS7adRcnlL7KllVOyhYfPAwRU0Y9dKi-z34-oxERB-h4ufd0aHqeZwoqpLhV1I-ZQuGQVECkAgBM~1nUNZEoY9R9PNYXqAdlyT~uHxPNah9st~fjdH3VpX0grTNyjgzzCfi1f52vpM5HFtVcBT3qzrhTAyaPq5OPcZiHgLzxq0ubVnyLm8jP1-ttbj7CZlhjkUwieKje~Tk0o1rIVwxVu7pDpTEc8cOtP-~OPq1QBzfyNJ3LQ--eABQoRU-yfNSA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 6.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 6.97
@@ -14920,6 +15329,10 @@
         {
           "date": "2026-12-01",
           "best_price": 6.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 6.97
         }
       ],
       "notes": []
@@ -14959,10 +15372,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.97
@@ -15250,6 +15659,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.97
         }
       ],
       "notes": []
@@ -15278,14 +15691,14 @@
       "offers": [
         {
           "merchant": "Real Canadian Superstore",
-          "name": "NO NAME\u00ae TOMATO PASTE, TOMATO SAUCE OR PASTA SAUCE, 369/680 ML",
+          "name": "UNICO PASTA, 700/900 G OR PRIMO PASTA SAUCE, 680 ML",
           "price": 1.97,
           "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441295944/1795223458/extra_large.jpg"
+          "post_price_text": "OVER LIMIT PAY 2.49 EA",
+          "sale_story": "LIMIT 4",
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442229716/1796115288/extra_large.jpg"
         },
         {
           "merchant": "No Frills",
@@ -15332,6 +15745,17 @@
           "image_url": "https://f.wishabi.net/page_items/441293987/1795217283/extra_large.jpg"
         },
         {
+          "merchant": "Walmart",
+          "name": "S&W spaghetti sauce",
+          "price": 3.98,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "Rollback",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442175578/1796103188/extra_large.jpg"
+        },
+        {
           "merchant": "Buy-Low Foods",
           "name": "Western Family Pasta Sauce",
           "price": 4.97,
@@ -15354,6 +15778,17 @@
           "image_url": "https://f.wishabi.net/page_items/441998531/1795650785/extra_large.jpg"
         },
         {
+          "merchant": "FreshCo",
+          "name": "UFC Sweet Spaghetti Sauce or Tomato Sauce Filipino Style 1 kg",
+          "price": 5.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "SAVE UP TO $2",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190131/1795838203/extra_large.jpg"
+        },
+        {
           "merchant": "Wholesale Club and Club Entrep\u00f4t",
           "name": "PASTA OR PIZZA SAUCE, 2.84 L",
           "price": 6.99,
@@ -15365,6 +15800,17 @@
           "image_url": "https://f.wishabi.net/page_items/439771079/1793859704/extra_large.jpg"
         },
         {
+          "merchant": "Nesters Market",
+          "name": "Classico Pasta Sauce",
+          "price": 7.0,
+          "pre_price_text": "2 for",
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142847/1795827612/extra_large.jpg"
+        },
+        {
           "merchant": "Thrifty Foods",
           "name": "Stefano Pasta Sauce",
           "price": 7.49,
@@ -15374,17 +15820,6 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441059597/1795193153/extra_large.jpg"
-        },
-        {
-          "merchant": "Nesters Market",
-          "name": "Carbone Pasta Sauce",
-          "price": 9.99,
-          "pre_price_text": null,
-          "post_price_text": "ea",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441291293/1795206530/extra_large.jpg"
         },
         {
           "merchant": "Choices Markets",
@@ -15399,10 +15834,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.0
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.0
@@ -15754,6 +16185,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.97
         }
       ],
       "notes": []
@@ -15768,9 +16203,9 @@
         "value": 1,
         "unit": "L"
       },
-      "best_price": 5.99,
-      "best_unit_price": 5.99,
-      "median_price": 10.99,
+      "best_price": 4.0,
+      "best_unit_price": 4.0,
+      "median_price": 7.99,
       "thresholds": {
         "good": 5.0,
         "fair": 6.5,
@@ -15780,6 +16215,17 @@
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "No Frills",
+          "name": "RIO MARE TUNA SALAD OR TUNA IN OLIVE OIL, 160 G",
+          "price": 4.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442167810/1795821754/extra_large.jpg"
+        },
         {
           "merchant": "Safeway",
           "name": "COMPLIMENTS BALANCE Non-Hydrogenated or Olive Oil Margarine",
@@ -15803,6 +16249,28 @@
           "image_url": "https://f.wishabi.net/page_items/441397267/1795410227/extra_large.jpg"
         },
         {
+          "merchant": "FreshCo",
+          "name": "Gallo Olive Oil 1 L or Squeeze Olive Oil 750 mL - FreshCo Scene+",
+          "price": 7.97,
+          "pre_price_text": "Scene+ Member Pricing",
+          "post_price_text": null,
+          "sale_story": "SAVE 34%",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442189976/1795838203/extra_large.jpg"
+        },
+        {
+          "merchant": "Real Canadian Superstore",
+          "name": "BERTOLLI OLIVE OIL, 450/500 ML",
+          "price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": "OVER LIMIT PAY 9.99 EA",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192794/1795830591/extra_large.jpg"
+        },
+        {
           "merchant": "Walmart",
           "name": "Saporito extra virgin olive oil",
           "price": 8.44,
@@ -15814,37 +16282,15 @@
           "image_url": "https://f.wishabi.net/page_items/441397712/1795410205/extra_large.jpg"
         },
         {
-          "merchant": "No Frills",
-          "name": "GALLO EXTRA VIRGIN OLIVE OIL, 750 ml/1L",
-          "price": 8.99,
-          "pre_price_text": "only",
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441281547/1795223141/extra_large.jpg"
-        },
-        {
-          "merchant": "Real Canadian Superstore",
-          "name": "BERTOLLI OLIVE OIL, 750 ML/1 L",
+          "merchant": "Thrifty Foods",
+          "name": "Panache Extra Virgin Olive Oil",
           "price": 10.99,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": "Get PC Optimum 1,000 pts, $1 back in points",
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442059772/1795708919/extra_large.jpg"
-        },
-        {
-          "merchant": "FreshCo",
-          "name": "Bertolli Olive Oil 750 mL - 1 L",
-          "price": 13.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": "SAVE $3.99",
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441213664/1795137858/extra_large.jpg"
+          "pre_price_text": "Scene+ Member Price",
+          "post_price_text": "EACH",
+          "sale_story": "MEMBERS SAVE $2",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442138072/1795768489/extra_large.jpg"
         },
         {
           "merchant": "Loblaws",
@@ -15856,24 +16302,9 @@
           "valid_from": "2026-11-26T08:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441294240/1795217295/extra_large.jpg"
-        },
-        {
-          "merchant": "Choices Markets",
-          "name": "Bioitalia Organic Extra Virgin Olive Oil",
-          "price": 21.99,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-01T04:00:00+00:00",
-          "valid_to": "2026-12-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/439204280/1793327358/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 6.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 8.77
@@ -16225,6 +16656,10 @@
         {
           "date": "2026-12-01",
           "best_price": 5.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.0
         }
       ],
       "notes": []
@@ -16279,14 +16714,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81N2NjNDM4MTExZTI2ZDRhNzI2MmRkYTFhY2MxZTYzYi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTjJOak5ETTRNVEV4WlRJMlpEUmhOekkyTW1Sa1lURmhZMk14WlRZellpOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4ODc3NH19fV19&Signature=kDJn2ZucLzcUJVYqiPqegDnQ9W-qxQR8Rgpw1pXEvttCJiP29Vx12BvccNefcUeeDfKnatu3HVcTerq46e1kjdGf93xUGS7IM-rem~dWpb-V6b2~RoNt-vldPsNTYducCg8mlVMQWlLV5vzrbiOWu-kOkTtKmX5UH5M9zf5vTkPdOtGUTvWi6orYfaiZFnJbwpsk-gBOgcL2uPEKUykuPQHLs4PU9RILn3xCEC79haUqImy-YlAHhN5NDKSeYxWl2GMfzfrJw242xn1z6JUaT80mB59nPWdyg82SnyehrgztghGROYov6Kh8vFu2ON1EUfeuEJ5AbiCmEj2nTKbncA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81N2NjNDM4MTExZTI2ZDRhNzI2MmRkYTFhY2MxZTYzYi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTjJOak5ETTRNVEV4WlRJMlpEUmhOekkyTW1Sa1lURmhZMk14WlRZellpOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwNzc4Mn19fV19&Signature=QjvQyjvYgwghwSL-w1YvCZRGjgpAV557OqXysfB77KNrdOG~3jTcOw0uJhH3y~vJvkr9sf0nBQo3yD4xi9NTM0GBb8UEcKBUFNPSuppXQauHG8cXtLstMy9vakNqPn6xWY6oZ7ZVxiFxVatFao90Dfuc9-oHxdob2LQIHpHJ2Zj17qN3HXS45uf9zS~wML2ukICk2V~hXvQWpQFjw25Hox7-4tDbxDexCxafFEzVVkSNi8dTywN0Kwhrz9ZplS8o6a~T9NkFKl-EcCXBmMtwwaZD~Q32XoZ6f7MpP8VwwqKAY87X9gXpee8L2krZVBUcbtfe5w0Tyn-Fr~qIYMWwuA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 3.77
-        },
         {
           "date": "2026-09-03",
           "best_price": 3.77
@@ -16638,6 +17069,10 @@
         {
           "date": "2026-12-01",
           "best_price": 3.77
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.77
         }
       ],
       "notes": []
@@ -16659,16 +17094,12 @@
         "good": 2.77,
         "fair": 2.77,
         "min_seen": 1.18,
-        "max_seen": 15.0,
-        "samples": 87
+        "max_seen": 12.99,
+        "samples": 86
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 15.0
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.18
@@ -17034,7 +17465,7 @@
         "fair": 4.47,
         "min_seen": 4.47,
         "max_seen": 4.47,
-        "samples": 56
+        "samples": 57
       },
       "user_good_price": null,
       "offers": [
@@ -17047,7 +17478,7 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81ZGFmMjRkNjE4YzQwZjJkZWNiOGU0YzUwODc2MmI5OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxWkdGbU1qUmtOakU0WXpRd1pqSmtaV05pT0dVMFl6VXdPRGMyTW1JNU9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4MzM1Mn19fV19&Signature=gIgPFEfJFiyP4JJyhdjIB-BOwfMf2R6cdPl43Q-duYL5iljFuZlXV5C34LA3zJRPveINMM4g8Jz0G00mEK5mpsEwv7u3rOuP77-NVLXMhQcbnQ5H65yDfNecrx9MHI3z4GOmB4k7-v5Xtr~n3xDp5Ovn~R60XrU1JcX~l9Rs6Vb1T0PfpSjO-ryc56qqUlAN6lVmGSgTXMdj9IOd2e9eQzLQksc~UKW6gdIeRRVygh03iWoJgOBYHoPtj4ES7OXRM~dZkX49tNSwGDUJUB3y8rht~~aALzsYeB8iRXR66DBJu07b6iWsmnOOWHGaViGmJZ31G1SV1I4076-1hb53Nw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81ZGFmMjRkNjE4YzQwZjJkZWNiOGU0YzUwODc2MmI5OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxWkdGbU1qUmtOakU0WXpRd1pqSmtaV05pT0dVMFl6VXdPRGMyTW1JNU9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwNDczNH19fV19&Signature=LUMftGXN66swvqTm2FwUwh-pZH7iD6-U1Qprpxg1FYA-oFsV36x6UKDnKb-R8RX0U7908T2kyQE~DUxLASdZadTyMT2EMsdIiiUqLrsyIhg0Lgf0m7Q930Qh4TD9xBphsnESncK3h-npZ8vNmFH9-yz6NR5Sf2jOgghsYAJZV3g8gO59dXvJGbRVlpHa1s4kWb6EVlDqn3eYIeT8q~Yz2rGKiE4NEUPnjgSHbDC9oHkOo1eOVjve7etvMDUFrn~KrYOeZdUG42CClwkkdKlwo8oBcsjDs4vbM~RgqXRSwszVleSn21QYYOLNRD47iiQh56gw-x7QGpqWGAQjmz9daA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
@@ -17274,6 +17705,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.47
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.47
         }
       ],
       "notes": []
@@ -17295,16 +17730,12 @@
         "good": 3.47,
         "fair": 3.47,
         "min_seen": 3.47,
-        "max_seen": 6.97,
-        "samples": 26
+        "max_seen": 3.99,
+        "samples": 25
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 6.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 3.47
@@ -17517,14 +17948,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9hNjY3ZGRmMDYxZDQ5OWIzY2YwMzIyOGNkYmY0MjdlNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzloTmpZM1pHUm1NRFl4WkRRNU9XSXpZMll3TXpJeU9HTmtZbVkwTWpkbE5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4MDY5MH19fV19&Signature=lpPFOcXs3JQ3RbZDiXytwH9AgsJ38hdCUJ5x-SZjvlBeKmRJ97zFivRZlJkJp3SmOK2wr4WK~kvnhlao5Z8BVQAvzigz6HZJcZ5OvIwJQwNs9B-RSTqS64YVJEu5VUszbF~LrnftXhSzWst8ldPW36X6Z-Qav5ujMSUyeJEEltb8Q8KpyGEiPFypPGmcRsgKqYm1zKBT9iw0dwgXqiNgHDCrXa2v522Ek17i3pSUMrcclWzclq9d8U5PFu45zeIl-H0eOkJePjB~EeNrZALNSxSJiiYsRPlcNEjsUIe28Vv-5glUtLl7u5E90bcAx6yTIdMobP~B~w~nzFOCUs2ZqA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9hNjY3ZGRmMDYxZDQ5OWIzY2YwMzIyOGNkYmY0MjdlNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzloTmpZM1pHUm1NRFl4WkRRNU9XSXpZMll3TXpJeU9HTmtZbVkwTWpkbE5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwNTMyOX19fV19&Signature=bQLTegxsRYKTyySGuLBJbPLKgCthLEbnmXr1urmbPh24NjeFurFRz44WFOzkwUBzTegktyXkz26AVIu~pzN1ogPztpRRAOLuwFiabj4jNq6QtKHTcJyegnEmkLFl2FJkXZLK333SM6p8-LKZNc5IFDFp7AC8i26gvUoSMsHDSaeLoFuNTahTmkL1dqp6CEyspJgZKphMKgOzafXxmZHn2zTVUMz~PjOvEaqOxMC4ZCEzcl~zcPDPM1knovvS4KSW9ph~2GztPmyTgyknfN7DiWL2z~XdtU1Rwf7ZSIDrlxo9PJGtPowCT7~NdUOO5wmiD~4Ms1JPXbZwwGPdlagyUA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 9.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 9.97
@@ -17876,6 +18303,10 @@
         {
           "date": "2026-12-01",
           "best_price": 9.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 9.97
         }
       ],
       "notes": []
@@ -17911,14 +18342,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81M2FhNjExZjNhNzA3YWM2ZjM4NDhiYTdmODA2ZjdkNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTTJGaE5qRXhaak5oTnpBM1lXTTJaak00TkRoaVlUZG1PREEyWmpka05pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY3ODY1OX19fV19&Signature=sjcEmuSp7sCg7Ajm1mcLUfaQTD296HwxP9lyKSy5FSv5qFW9XoKk7Ok8KjTTTwOysS3i9esxs8PLlTqTZ1ySnbEqwQPjz5JNbA7W7D9~K8ywQXPHW-HAQ9DidNNk129JvV-kIAtUUPfDQLBIKt1QFYKW~fIJolTMufmhY56V-bI~uN7RsIyzDpuBdDTPbBrXdEASB5-IoEQM4pEnoKTBOHxZx7dMP1aX21X6NDc-pEyk2oMv5zMUO~-99EYkK~8TkaVstT5plvdG8e47DAOxlEz-RFkM-9f0OjatQBmJSLlNKMdL69omH~99FA4Dg3xf2T8cEHM1VP8kc0iH8KaJBw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81M2FhNjExZjNhNzA3YWM2ZjM4NDhiYTdmODA2ZjdkNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTTJGaE5qRXhaak5oTnpBM1lXTTJaak00TkRoaVlUZG1PREEyWmpka05pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njc5Nzc4NX19fV19&Signature=UvzY4PExNwW2dPVbjLKWcKYBj3PaDOnBJGmDW8jHuzBEPrIXzvKhxZdUTQFI0oNJod75Kvmd3lw3XMhfdOtVrbldWeG7kJbKT~YpVcDrwsUDJtH4~1f~RCCMWrQywEv-WQMTeRI0vXd2jBw1oxQ7h0Im4aGwI92Q9Gdh9rj05qbrNcB4IfZFsYisYqBU~kJsSOKX1uxxJAroCnMVSZh6QKcgRY3dY3ESechto2kSDMLP2lmijVnhPmsbsbv5fqv0dMpHwUphrC2eB-aWRWEIXUiH9XrLAd8TLdbnxC0x0d3yKw~cAHN7qnG~aa2uptldx0Sl3iiH9LJXGfutY0i-EQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 4.97
-        },
         {
           "date": "2026-10-06",
           "best_price": 4.97
@@ -18142,6 +18569,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.97
         }
       ],
       "notes": []
@@ -18164,15 +18595,11 @@
         "fair": 3.68,
         "min_seen": 3.68,
         "max_seen": 3.68,
-        "samples": 7
+        "samples": 6
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 3.68
-        },
         {
           "date": "2026-10-09",
           "best_price": 3.68
@@ -18218,15 +18645,11 @@
         "fair": 1.88,
         "min_seen": 1.88,
         "max_seen": 1.88,
-        "samples": 36
+        "samples": 35
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.88
-        },
         {
           "date": "2026-09-11",
           "best_price": 1.88
@@ -18401,14 +18824,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8yNzAwNGZlOWE5YTFlNzM3ZWQzNjk3OTZmZGY1YWMyNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh5TnpBd05HWmxPV0U1WVRGbE56TTNaV1F6TmprM09UWm1aR1kxWVdNeU5pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4NjczMH19fV19&Signature=UiFTVjIgEjd~SIMzSjSo49CQzf4IZ9EJBCg64slk4x34nT3djpe4t2gLGqzamivVb5uhNn-Cj2wtDutq1S8nLrYLvSviAsrXJCBnOSJAytg4KpPOUFKY5NElo2vBHgKIdj2rfcibQTWvQXFc-R9uz5TZVTvv~I85I6TZ5Je8eCydA9y7TKniIDj9D4m54H7YuMNvMufPoW92qat9s4RQmGpC-5BFJMXD4hQpjbg71~vesUCy~hJOCeW-f9jAbn8VYVqBpXd6HwycGIbxvr8Q0Goh1N~netf31wL-kKC5SL0OcCH7-U28nE5TTXx7Zbp7DL-2cBxlNlnAg1Nwk-R6hg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8yNzAwNGZlOWE5YTFlNzM3ZWQzNjk3OTZmZGY1YWMyNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh5TnpBd05HWmxPV0U1WVRGbE56TTNaV1F6TmprM09UWm1aR1kxWVdNeU5pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njc5ODA5OH19fV19&Signature=kq7twoznBkewJasctCfHWhrQLmGnnOtgGREDUormK6fAtQHniqjac3CqSpzF6rUeTVEaUkf2eedyiaesngCU9ZJQqQmdKVrz18oBsbcf1Bk0rkfkaPLJhe00VmL0jqvRw2L4cs-IVDL7mdJf1ZRbXcSwITKfTflft6~NdX6t8FwGrnMVGG~BGDGRXA4hlyGFn~aMe8oAUNKIilInJ8HBltqQ1kSm~NdsM4bXYdZqQnWJerdK5gy5llRvsILqkMojV3vkquj7DIvSxhui0Oa00ydEpIY1XB51o1FJSovyOKUtBRi4N7yn~j8YtnmiZrTd39W7oC7Si4UB5HEyeCcT-g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.84
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.84
@@ -18760,6 +19179,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.84
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.84
         }
       ],
       "notes": []
@@ -18795,14 +19218,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8zMDg4MzdkNzNjYjY2NmY1NTBiYjRjMzlmNTY2ZTYzMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh6TURnNE16ZGtOek5qWWpZMk5tWTFOVEJpWWpSak16bG1OVFkyWlRZek1TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4Njk5M319fV19&Signature=TYzIV-hf3UGvxOxUt55iJ9hs8aXvXpj15d4Kkkft6m35fkC4UK9YgDm6bF6k2oT7ckwTdpgMUCVuGbWEyC4~8bKlmVx0tO5LOQ-H~GlybowiXe8ZTWQ-QLKPIlBfNmkVj58NNrciBl2SfSqYgQ7q~qsZ0iyXU4F0urmL5ROeknZsufAxVKAIlehRLBGQGsOcDjX0pYdF0ajskXvgS~Hr1Gg1Snd-cHzVU0~DYEP1PiMScNND4Lc~X5q369wNIAvZu~8YZayoGcBgbaey1q3tnUAf320qj5U2y-nIgpGxgiVuDPolmMV0clm2YRDMh--~8IIiGxLgnvcDwDLXk54QBw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8zMDg4MzdkNzNjYjY2NmY1NTBiYjRjMzlmNTY2ZTYzMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh6TURnNE16ZGtOek5qWWpZMk5tWTFOVEJpWWpSak16bG1OVFkyWlRZek1TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwMzMyNH19fV19&Signature=WVNJmXEY8UCVEsoEPcWguJalxcGlo7LtPYK6Wq8eUcS5y8WiGFi3USGtZCZhL6pBp6XSl8f8rkImtUp7z7UCR764m1BU584plyXT-fovRlwc1o8gcCqtaeP6ft1mIO4XlG00n2lpMI0MmHtkBti4LYn9gD5OC-F4jnxJ8rdVQaIMCxuoKsomLg6QhE7ZFceVbvNh5l5zV7FYomXiuU53W4md5DOHbidNNJ7mrlEoNRoA~C-He1~NxD0zvwrjFqRSVJ7DhmOS4DF6I8-zOV6S6arveQkiD-i-bMleb2EV2zOJgP7a5FpdpsGpgv~IBc9W88kv3yEwffskpH5-2wASag__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.97
@@ -19102,6 +19521,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.97
         }
       ],
       "notes": []
@@ -19118,7 +19541,7 @@
       },
       "best_price": 2.47,
       "best_unit_price": 0.0043,
-      "median_price": 3.47,
+      "median_price": 3.0,
       "thresholds": {
         "good": 2.47,
         "fair": 2.99,
@@ -19162,6 +19585,17 @@
           "image_url": "https://f.wishabi.net/page_items/441213570/1795137842/extra_large.jpg"
         },
         {
+          "merchant": "Your Independent Grocer",
+          "name": "POST CEREAL, 283-525 G",
+          "price": 3.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-11-26T08:00:00+00:00",
+          "valid_to": "2026-12-03T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441321212/1795243613/extra_large.jpg"
+        },
+        {
           "merchant": "Loblaws",
           "name": "POST CEREAL, 283-525 G",
           "price": 3.0,
@@ -19173,15 +19607,15 @@
           "image_url": "https://f.wishabi.net/page_items/441294154/1795217283/extra_large.jpg"
         },
         {
-          "merchant": "Your Independent Grocer",
-          "name": "POST CEREAL, 283-525 G",
+          "merchant": "Real Canadian Superstore",
+          "name": "POST RETAIL SIZE CEREAL, 283-525 G",
           "price": 3.0,
           "pre_price_text": null,
-          "post_price_text": null,
+          "post_price_text": "OVER LIMIT PAY 4.49 EA",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441321212/1795243613/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192791/1795830588/extra_large.jpg"
         },
         {
           "merchant": "Buy-Low Foods",
@@ -19195,55 +19629,40 @@
           "image_url": "https://f.wishabi.net/page_items/441397614/1795410228/extra_large.jpg"
         },
         {
-          "merchant": "Real Canadian Superstore",
-          "name": "GENERAL MILLS FAMILY SIZE CEREAL, 455-778 G",
-          "price": 5.47,
-          "pre_price_text": null,
-          "post_price_text": "OVER LIMIT PAY 6.49 EA",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441296041/1795223445/extra_large.jpg"
-        },
-        {
           "merchant": "Safeway",
-          "name": "Family Size Cereal",
-          "price": 5.99,
+          "name": "Cereal",
+          "price": 4.49,
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441066665/1795043048/extra_large.jpg"
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441977152/1795641414/extra_large.jpg"
+        },
+        {
+          "merchant": "Thrifty Foods",
+          "name": "Kellogg's Cereal",
+          "price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "EACH",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442138067/1795768486/extra_large.jpg"
         },
         {
           "merchant": "Nesters Market",
           "name": "Kellogg's Cereal",
-          "price": 5.99,
+          "price": 4.99,
           "pre_price_text": null,
           "post_price_text": "ea",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441291288/1795206525/extra_large.jpg"
-        },
-        {
-          "merchant": "Thrifty Foods",
-          "name": "Post Jumbo Cereal",
-          "price": 8.99,
-          "pre_price_text": null,
-          "post_price_text": "EACH",
-          "sale_story": null,
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441284303/1795193175/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142840/1795827606/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 2.47
-        },
         {
           "date": "2026-09-03",
           "best_price": 2.47
@@ -19594,6 +20013,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 2.47
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 2.47
         }
       ],
@@ -19628,18 +20051,29 @@
         "value": 925,
         "unit": "g"
       },
-      "best_price": 4.99,
-      "best_unit_price": 0.0054,
-      "median_price": 16.0,
+      "best_price": 3.99,
+      "best_unit_price": 0.0043,
+      "median_price": 8.99,
       "thresholds": {
         "good": 6.0,
-        "fair": 7.99,
-        "min_seen": 4.99,
+        "fair": 6.0,
+        "min_seen": 3.99,
         "max_seen": 11.99,
         "samples": 89
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Loblaws",
+          "name": "ELITE TURKISH GROUND COFFEE, 100 G",
+          "price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156383/1795822084/extra_large.jpg"
+        },
         {
           "merchant": "FreshCo",
           "name": "Excelsior Ground Coffee",
@@ -19663,6 +20097,17 @@
           "image_url": "https://f.wishabi.net/page_items/441066364/1795043045/extra_large.jpg"
         },
         {
+          "merchant": "Thrifty Foods",
+          "name": "Compliments Ground Coffee",
+          "price": 8.0,
+          "pre_price_text": null,
+          "post_price_text": "EACH",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442001740/1795768475/extra_large.jpg"
+        },
+        {
           "merchant": "No Frills",
           "name": "PC\u00ae GROUND COFFEE 340 g or PODS 12's",
           "price": 8.99,
@@ -19674,59 +20119,37 @@
           "image_url": "https://f.wishabi.net/page_items/441281619/1795223136/extra_large.jpg"
         },
         {
-          "merchant": "Thrifty Foods",
-          "name": "Level Ground Coffee",
-          "price": 10.99,
-          "pre_price_text": null,
-          "post_price_text": "EACH",
-          "sale_story": "200 Scene+ PTS when you buy 2",
-          "valid_from": "2026-11-26T07:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441291363/1795193164/extra_large.jpg"
-        },
-        {
-          "merchant": "Loblaws",
-          "name": "MAXWELL HOUSE ROAST & GROUND COFFEE, 631-925 G OR MAXWELL HOUSE SINGLE SERVE PODS, 30 PACK",
-          "price": 16.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441294194/1795217283/extra_large.jpg"
-        },
-        {
           "merchant": "Your Independent Grocer",
-          "name": "MAXWELL HOUSE ROAST & GROUND COFFEE, 631-925 G",
-          "price": 16.0,
+          "name": "STARBUCKS ROAST & GROUND COFFEE, 283-340 G, K-CUP PODS, 10'S OR INSTANT COFFEE, 90-202 G",
+          "price": 10.0,
           "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441321252/1795243613/extra_large.jpg"
-        },
-        {
-          "merchant": "Choices Markets",
-          "name": "Kicking Horse Organic Ground Coffee",
-          "price": 16.99,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-01T04:00:00+00:00",
-          "valid_to": "2026-12-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/439203705/1793327356/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202391/1795844352/extra_large.jpg"
         },
         {
           "merchant": "Real Canadian Superstore",
-          "name": "PC\u00ae ROAST AND GROUND COFFEE, 800-930 G",
-          "price": 19.99,
+          "name": "KICKING HORSE GROUND COFFEE, 264 G",
+          "price": 10.97,
+          "pre_price_text": null,
+          "post_price_text": "OVER LIMIT PAY 17.49 EA",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192592/1795830566/extra_large.jpg"
+        },
+        {
+          "merchant": "Walmart",
+          "name": "Tim Hortons ground coffee",
+          "price": 22.97,
           "pre_price_text": null,
           "post_price_text": null,
-          "sale_story": "Get 3,000 PC Optimum pts, $3 back in points",
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442059777/1795708922/extra_large.jpg"
+          "sale_story": "Rollback",
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442309096/1796103481/extra_large.jpg"
         },
         {
           "merchant": "Wholesale Club and Club Entrep\u00f4t",
@@ -19738,24 +20161,9 @@
           "valid_from": "2026-11-12T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/439770960/1793859698/extra_large.jpg"
-        },
-        {
-          "merchant": "Walmart",
-          "name": "Ninja pods and grounds single-serve coffee maker",
-          "price": 69.98,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": "SAVE $30",
-          "valid_from": "2026-11-26T02:00:00+00:00",
-          "valid_to": "2026-12-03T01:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/440883156/1795121312/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 8.99
-        },
         {
           "date": "2026-09-03",
           "best_price": 8.99
@@ -20107,6 +20515,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.99
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.99
         }
       ],
       "notes": []
@@ -20129,15 +20541,11 @@
         "fair": 3.98,
         "min_seen": 3.98,
         "max_seen": 5.84,
-        "samples": 71
+        "samples": 70
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 5.84
-        },
         {
           "date": "2026-09-03",
           "best_price": 5.84
@@ -20452,14 +20860,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jNWMwMDJlMTU3MTdhOTU0ODZkODc0ZGJkZDI3MmZhZC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqTldNd01ESmxNVFUzTVRkaE9UVTBPRFprT0RjMFpHSmtaREkzTW1aaFpDOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjY4MTA3MH19fV19&Signature=ZhN~TuNXWjOm-stNKhvn2KufCupjYaKuPnGpgLf2DJLhBsR3i9TxV17P~cQc1gxTLpFa7AW5hDF67OVSYAcBdBpvkME0hZM2YCcDI624yAAP4Ium0~tgzdeBJu2fDw-jrJc~OUZfXgdLEINvh4m-2bh5SsQyKTiqIcO8RIcboCmh7T2wEkG9iANArKrFjzeJBoS1aUcDa0H87qwnpzKIkfCZyn37rwpzdVz4tPjmiUxHHpICCeHPXqlSS51L~eoDSb2ZcEIATAVvvGrGu8sN3SVmqS4VsNss27Nw-DUmZb8XuBjuJEOYMI1IhzcqFxvu9OuezBbkqjFh87JX5T8FzA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jNWMwMDJlMTU3MTdhOTU0ODZkODc0ZGJkZDI3MmZhZC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqTldNd01ESmxNVFUzTVRkaE9UVTBPRFprT0RjMFpHSmtaREkzTW1aaFpDOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjgwMTM4N319fV19&Signature=FwG9P4o3SmTurNkhOhd80AYq2xjXxNwEHPbv4xj8-BcWtChrsD5mLM7bawu-~2lNZQHGL7Cv0qYq7vgbH0ZSN9WAJ9UwzHDdv0ZkuEl1jxlqhnTZZEH2X4so9wemHYq5dBX1z4GQ8JHXGEbI2VUYn4t~Rm0w35db7-MkYNWWSodbFCig8ERP6X0EPzYwbB4WBeQraviyZq4l-hOBLMe0LvERNFF1gwneEA3M4F8f1iJGsr91vNg3tCWT-~uhKsbMx7ZD1OtwZj8UcvgGvwC5hF7OjD4uPmQag5nduaFLDtwxWuOgr-qtmDl3lVUxYxB6fKwm~hidHlqFz9mMNECmiA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 3.37
-        },
         {
           "date": "2026-09-03",
           "best_price": 3.37
@@ -20811,6 +21215,10 @@
         {
           "date": "2026-12-01",
           "best_price": 3.37
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.37
         }
       ],
       "notes": []
@@ -20850,10 +21258,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 3.47
-        },
         {
           "date": "2026-09-09",
           "best_price": 2.97
@@ -20985,6 +21389,10 @@
         {
           "date": "2026-12-01",
           "best_price": 8.96
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 8.96
         }
       ],
       "notes": []
@@ -20999,18 +21407,40 @@
         "value": 1.5,
         "unit": "L"
       },
-      "best_price": 7.0,
-      "best_unit_price": 4.6667,
-      "median_price": 7.0,
+      "best_price": 4.99,
+      "best_unit_price": 3.3267,
+      "median_price": 5.0,
       "thresholds": {
         "good": 4.68,
         "fair": 4.68,
         "min_seen": 4.68,
         "max_seen": 7.99,
-        "samples": 49
+        "samples": 50
       },
       "user_good_price": null,
       "offers": [
+        {
+          "merchant": "Thrifty Foods",
+          "name": "Nestl\u00e9 Premium Frozen Dessert or Real Dairy Ice Cream 1.5 L or Premium Novelties 4-10 Pack",
+          "price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "EACH",
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442115018/1795768481/extra_large.jpg"
+        },
+        {
+          "merchant": "FreshCo",
+          "name": "Compliments Candy Cane Ice Cream 1.5 L",
+          "price": 5.0,
+          "pre_price_text": "only",
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T07:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442190081/1795838197/extra_large.jpg"
+        },
         {
           "merchant": "Real Canadian Superstore",
           "name": "PC\u00ae CREAM FIRST\u2122 ICE CREAM, 1.5 L",
@@ -21219,6 +21649,10 @@
         {
           "date": "2026-12-01",
           "best_price": 7.0
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 4.99
         }
       ],
       "notes": []
@@ -21233,9 +21667,9 @@
         "value": 1.75,
         "unit": "L"
       },
-      "best_price": 4.25,
-      "best_unit_price": 2.4286,
-      "median_price": 4.25,
+      "best_price": 3.5,
+      "best_unit_price": 2.0,
+      "median_price": 3.5,
       "thresholds": {
         "good": 3.5,
         "fair": 3.99,
@@ -21247,21 +21681,17 @@
       "offers": [
         {
           "merchant": "Real Canadian Superstore",
-          "name": "TROPICANA ORANGE JUICE OR DRINKS, 1.36 L OR PURE LEAF ICED TEA, 1.75L",
-          "price": 4.25,
+          "name": "NO NAME\u00ae APPLE OR ORANGE JUICE BLENDS , 1.75 L OR LEMONADE OR TEA, 1.36 L",
+          "price": 3.5,
           "pre_price_text": null,
-          "post_price_text": null,
+          "post_price_text": "OVER LIMIT PAY 3.99 EA",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442059778/1795708923/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192811/1795830585/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 3.5
-        },
         {
           "date": "2026-09-03",
           "best_price": 3.5
@@ -21557,6 +21987,10 @@
         {
           "date": "2026-12-01",
           "best_price": 4.25
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 3.5
         }
       ],
       "notes": []
@@ -21589,7 +22023,7 @@
       },
       "best_price": 2.97,
       "best_unit_price": 0.0102,
-      "median_price": 3.79,
+      "median_price": 3.97,
       "thresholds": {
         "good": 2.5,
         "fair": 2.97,
@@ -21633,6 +22067,17 @@
           "image_url": "https://f.wishabi.net/page_items/441213658/1795137850/extra_large.jpg"
         },
         {
+          "merchant": "Real Canadian Superstore",
+          "name": "OLD DUTCH POTATO CHIPS 250-290G, ARRIBA 235/290 G AND RESTAURANTE TORTILLA CHIPS 275/290 G",
+          "price": 3.33,
+          "pre_price_text": null,
+          "post_price_text": "OVER LIMIT PAY 4.49 EA",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442192585/1795830579/extra_large.jpg"
+        },
+        {
           "merchant": "Thrifty Foods",
           "name": "Compliments Organic Tortilla Chips",
           "price": 3.79,
@@ -21667,21 +22112,39 @@
         },
         {
           "merchant": "Nesters Market",
-          "name": "Western Family Tortilla Chips",
-          "price": 6.0,
-          "pre_price_text": "2 for",
-          "post_price_text": null,
+          "name": "Que Pasa Organic Tortilla Chips",
+          "price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": "ea",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441291207/1795206522/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142657/1795827603/extra_large.jpg"
+        },
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "FRIED TORTILLA CHIPS, 440 G",
+          "price": 8.0,
+          "pre_price_text": "2/",
+          "post_price_text": "or $5.00 ea.",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202633/1795844368/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "FRIED TORTILLA CHIPS, 440 G",
+          "price": 8.0,
+          "pre_price_text": "2/",
+          "post_price_text": "or $5.00 EA.",
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442157308/1795822100/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.97
-        },
         {
           "date": "2026-09-03",
           "best_price": 3.0
@@ -22033,6 +22496,10 @@
         {
           "date": "2026-12-01",
           "best_price": 2.97
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 2.97
         }
       ],
       "notes": []
@@ -22049,7 +22516,7 @@
       },
       "best_price": 1.25,
       "best_unit_price": 0.0053,
-      "median_price": 3.49,
+      "median_price": 3.0,
       "thresholds": {
         "good": 0.97,
         "fair": 1.87,
@@ -22083,14 +22550,36 @@
         },
         {
           "merchant": "Buy-Low Foods",
-          "name": "Old Dutch Potato Chips (220g) or Double Dutch Ridgies (200g)",
-          "price": 2.77,
+          "name": "Western Family Kettle Cooked Potato Chips",
+          "price": 1.97,
           "pre_price_text": null,
           "post_price_text": "ea",
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442060471/1795710070/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442198406/1795826042/extra_large.jpg"
+        },
+        {
+          "merchant": "Wholesale Club and Club Entrep\u00f4t",
+          "name": "PRINGLES PARTY STACK POTATO CHIPS, 179/188 G",
+          "price": 2.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-11-12T05:00:00+00:00",
+          "valid_to": "2026-12-03T07:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441564603/1795572740/extra_large.jpg"
+        },
+        {
+          "merchant": "No Frills",
+          "name": "LAY'S POTATO CHIPS, 200 G",
+          "price": 2.79,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442167923/1795821758/extra_large.jpg"
         },
         {
           "merchant": "Real Canadian Superstore",
@@ -22104,15 +22593,26 @@
           "image_url": "https://f.wishabi.net/page_items/441296121/1795223450/extra_large.jpg"
         },
         {
-          "merchant": "No Frills",
-          "name": "LAY'S POTATO CHIPS, 177-235 g",
+          "merchant": "Loblaws",
+          "name": "KETTLE BRAND POTATO CHIPS, 156/198 G",
           "price": 3.0,
-          "pre_price_text": "only",
+          "pre_price_text": null,
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441281548/1795223143/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2027-01-07T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156374/1795822087/extra_large.jpg"
+        },
+        {
+          "merchant": "Your Independent Grocer",
+          "name": "KETTLE BRAND POTATO CHIPS, 156/198 G",
+          "price": 3.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2027-01-07T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202412/1795844368/extra_large.jpg"
         },
         {
           "merchant": "Safeway",
@@ -22124,17 +22624,6 @@
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441066663/1795043046/extra_large.jpg"
-        },
-        {
-          "merchant": "Choices Markets",
-          "name": "Hardbite Natural Potato Chips",
-          "price": 3.49,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-01T04:00:00+00:00",
-          "valid_to": "2026-12-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/439204276/1793327356/extra_large.jpg"
         },
         {
           "merchant": "Thrifty Foods",
@@ -22159,28 +22648,6 @@
           "image_url": "https://f.wishabi.net/page_items/441291307/1795206526/extra_large.jpg"
         },
         {
-          "merchant": "Your Independent Grocer",
-          "name": "MISS VICKIE'S KETTLE COOKED POTATO CHIPS, 190/200 G OR SMARTFOOD POPCORN, 200 G",
-          "price": 5.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": "PC Optimum Get 2,000 pts when you buy 5, $2 back in points",
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441321241/1795243654/extra_large.jpg"
-        },
-        {
-          "merchant": "Loblaws",
-          "name": "MISS VICKIE'S KETTLE COOKED POTATO CHIPS, 190/200 G OR SMARTFOOD POPCORN, 200 G",
-          "price": 5.0,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": "Get PC Optimum 2,000 pts when you buy 3, $2 back in points",
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441294183/1795217311/extra_large.jpg"
-        },
-        {
           "merchant": "Costco",
           "name": "Ruffles All Dressed Potato Chips, 612 g",
           "price": 8.99,
@@ -22190,13 +22657,20 @@
           "valid_from": "2026-11-30T05:00:00+00:00",
           "valid_to": "2026-12-07T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/442294624/1796046188/extra_large.jpg"
+        },
+        {
+          "merchant": "Choices Markets",
+          "name": "Enjoy Life Chocolate Chips",
+          "price": 9.49,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": "GLUTEN FREE",
+          "valid_from": "2026-11-26T05:00:00+00:00",
+          "valid_to": "2026-12-03T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441194968/1795077644/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.87
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.87
@@ -22548,6 +23022,10 @@
         {
           "date": "2026-12-01",
           "best_price": 1.25
+        },
+        {
+          "date": "2026-12-02",
+          "best_price": 1.25
         }
       ],
       "notes": []
@@ -22564,7 +23042,7 @@
       },
       "best_price": 0.95,
       "best_unit_price": 0.0047,
-      "median_price": 4.99,
+      "median_price": 2.5,
       "thresholds": {
         "good": 1.29,
         "fair": 1.47,
@@ -22641,37 +23119,48 @@
           "image_url": "https://f.wishabi.net/page_items/441281620/1795223137/extra_large.jpg"
         },
         {
+          "merchant": "Your Independent Grocer",
+          "name": "DARE BRETON VINTA OR VEGGIE CRISPS CRACKERS, 100-225 G",
+          "price": 2.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2027-01-07T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442202409/1795844365/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "name": "DARE BRETON VINTA OR VEGGIE CRISPS CRACKERS, 100-225 G",
+          "price": 2.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "sale_story": null,
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2027-01-07T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442156365/1795822096/extra_large.jpg"
+        },
+        {
           "merchant": "Thrifty Foods",
           "name": "Cracker Barrel Cheese Slices",
           "price": 4.99,
           "pre_price_text": null,
-          "post_price_text": "EA",
+          "post_price_text": null,
           "sale_story": null,
           "valid_from": "2026-11-26T07:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441282644/1795193182/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/441059534/1795193152/extra_large.jpg"
         },
         {
-          "merchant": "Your Independent Grocer",
-          "name": "BLACK DIAMOND CHEESTRINGS OR CHEESE STICKS, 189-336 G OR CRACKER BARREL CHEESE BARS OR SHREDDED CHEESE, 250-400 G",
-          "price": 5.97,
-          "pre_price_text": null,
+          "merchant": "Nesters Market",
+          "name": "Carr's Crackers",
+          "price": 6.0,
+          "pre_price_text": "2 for",
           "post_price_text": null,
           "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441321073/1795243617/extra_large.jpg"
-        },
-        {
-          "merchant": "Loblaws",
-          "name": "BLACK DIAMOND CHEESTRINGS OR CHEESE STICKS, 189-336 G OR CRACKER BARREL CHEESE BARS OR SHREDDED CHEESE, 250-400 G",
-          "price": 5.97,
-          "pre_price_text": null,
-          "post_price_text": null,
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441293992/1795217286/extra_large.jpg"
+          "valid_from": "2026-12-03T08:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442142829/1795827611/extra_large.jpg"
         },
         {
           "merchant": "Choices Markets",
@@ -22683,17 +23172,6 @@
           "valid_from": "2026-11-26T05:00:00+00:00",
           "valid_to": "2026-12-03T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/441195010/1795077652/extra_large.jpg"
-        },
-        {
-          "merchant": "Nesters Market",
-          "name": "Cracker Barrel Shredded Cheese",
-          "price": 6.99,
-          "pre_price_text": null,
-          "post_price_text": "ea",
-          "sale_story": null,
-          "valid_from": "2026-11-26T08:00:00+00:00",
-          "valid_to": "2026-12-03T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441291087/1795206527/extra_large.jpg"
         },
         {
           "merchant": "Costco",
@@ -22708,10 +23186,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-02",
-          "best_price": 1.49
-        },
         {
           "date": "2026-09-03",
           "best_price": 1.5
@@ -23062,6 +23536,10 @@
         },
         {
           "date": "2026-12-01",
+          "best_price": 0.95
+        },
+        {
+          "date": "2026-12-02",
           "best_price": 0.95
         }
       ],
